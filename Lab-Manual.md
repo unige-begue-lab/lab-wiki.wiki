@@ -46,3 +46,63 @@ wisdom from experienced lab leaders.
 
 Now, as the lab is growing, I think it is time to bring the Manual to life.
 
+
+# The lab big picture – our lab values
+
+## Commitment to open and honest science
+
+The supreme value of The Bègue Lab is honesty - and that should be reflected in any and all our
+scientific practices.
+
+We believe that transparency and reproducibility are at the heart of good science.
+
+We ask that all code be stored on the University server with approriate documentation and that every
+paper we publish be fully reproducible.
+
+By the time we submit a preprint, we aim to have all analyses, data, and code needed to reproduce
+our figures ready to share with the scientific community.
+
+
+## We expect each other to:
+
+• Push the boundaries of translational psychiatric, neuroimaging and brain stimulation research
+while striving for personal excellence.
+
+• Recognize the human impact - the work we do ultimately affects human lives, so we must meet
+that standard of responsibility. This is bigger than us. We have to approach our research with the
+understanding that behind every data point is a person seeking better mental health care, and
+our findings may one day influence how they are treated.
+
+• Produce work we are proud of both individually and as a group.
+
+• Maintain rigorous attention to detail - double-check your work and be appropriately obsessive
+about accuracy.
+
+• Handle errors constructively - mistakes will inevitably occur; acknowledge them, learn from them,
+apologize and move forward. Don’t hold grudges. Don’t take it personally.
+
+• Be supportive - we're all in this together.
+
+• Balance independence with collaboration - be self-reliant and pro-active when possible, but ask
+for help when necessary.
+
+• Communicate with integrity - be transparent and honest, never lie, even when it's difficult to say
+the truth. The benefits for building trust are immense. Take the high road.
+
+• Share knowledge generously with the lab - mentorship takes many forms and often involves
+looking out for those more junior.
+
+• Develop technical proficiency where applicable - continuously improve skills in statistical
+software, coding, research methods, and relevant technologies.
+
+• Practice patience - robust science sometimes takes time, and that's simply how it goes.
+
+• Advocate for your needs - including personal and career goals.
+
+• Respect individual differences - honor each other's strengths, weaknesses, differences, and
+beliefs.
+
+• Maintain excellence while having fun - enjoy the research process.
+
+• Show respect for others' time and work - be reliable and show up, keep your promises, apologize
+when you fall short and do better next time.
