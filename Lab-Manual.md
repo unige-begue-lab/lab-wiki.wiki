@@ -73,7 +73,7 @@ that standard of responsibility. This is bigger than us. We have to approach our
 understanding that behind every data point is a person seeking better mental health care, and
 our findings may one day influence how they are treated.
 
-• Produce work we are proud of both individually and as a group.
+• **Produce work we are proud of both individually and as a group.**
 
 • **Maintain rigorous attention to detail -** double-check your work and be appropriately obsessive
 about accuracy.
@@ -81,7 +81,7 @@ about accuracy.
 • **Handle errors constructively -** mistakes will inevitably occur; acknowledge them, learn from them,
 apologize and move forward. Don’t hold grudges. Don’t take it personally.
 
-• Be supportive - we're all in this together.
+• **Be supportive -** we're all in this together.
 
 • **Balance independence with collaboration -** be self-reliant and pro-active when possible, but ask
 for help when necessary.
@@ -99,12 +99,12 @@ software, coding, research methods, and relevant technologies.
 
 • **Advocate for your needs -** including personal and career goals.
 
-•** Respect individual differences -** honor each other's strengths, weaknesses, differences, and
+• **Respect individual differences -** honor each other's strengths, weaknesses, differences, and
 beliefs.
 
 • **Maintain excellence while having fun -** enjoy the research process.
 
-• **Show respect for others' time and work - **be reliable and show up, keep your promises, apologize
+• **Show respect for others' time and work -** be reliable and show up, keep your promises, apologize
 when you fall short and do better next time.
 
 
@@ -119,7 +119,7 @@ o **Reliability builds trust -** Consistent attendance and dependable presence a
 successful research collaboration, individual growth, and maintaining fairness within the
 team.
 
-o** Punctuality matters -** Arrive on time for all scheduled meetings, experiments, and
+o **Punctuality matters -** Arrive on time for all scheduled meetings, experiments, and
 commitments. Respect others' time by honoring your commitments.
 
 o **Productive dialogue encouraged -** Professional discussions about research, methodologies,
@@ -127,3 +127,4 @@ and scientific developments contribute to a collaborative learning environment.
 
 o **Respectful interactions -** Maintain courteous and professional communication with all team
 members, regardless of hierarchy or role
+
