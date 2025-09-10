@@ -63,46 +63,67 @@ By the time we submit a preprint, we aim to have all analyses, data, and code ne
 our figures ready to share with the scientific community.
 
 
-## We expect each other to:
+## Lab Expectations
 
-• Push the boundaries of translational psychiatric, neuroimaging and brain stimulation research
-while striving for personal excellence.
+• **Push the boundaries of translational psychiatric, neuroimaging and brain stimulation research**
+**while striving for personal excellence.**
 
-• Recognize the human impact - the work we do ultimately affects human lives, so we must meet
+• **Recognize the human impact -** the work we do ultimately affects human lives, so we must meet
 that standard of responsibility. This is bigger than us. We have to approach our research with the
 understanding that behind every data point is a person seeking better mental health care, and
 our findings may one day influence how they are treated.
 
 • Produce work we are proud of both individually and as a group.
 
-• Maintain rigorous attention to detail - double-check your work and be appropriately obsessive
+• **Maintain rigorous attention to detail -** double-check your work and be appropriately obsessive
 about accuracy.
 
-• Handle errors constructively - mistakes will inevitably occur; acknowledge them, learn from them,
+• **Handle errors constructively -** mistakes will inevitably occur; acknowledge them, learn from them,
 apologize and move forward. Don’t hold grudges. Don’t take it personally.
 
 • Be supportive - we're all in this together.
 
-• Balance independence with collaboration - be self-reliant and pro-active when possible, but ask
+• **Balance independence with collaboration -** be self-reliant and pro-active when possible, but ask
 for help when necessary.
 
-• Communicate with integrity - be transparent and honest, never lie, even when it's difficult to say
+• **Communicate with integrity -** be transparent and honest, never lie, even when it's difficult to say
 the truth. The benefits for building trust are immense. Take the high road.
 
-• Share knowledge generously with the lab - mentorship takes many forms and often involves
+• **Share knowledge generously with the lab -** mentorship takes many forms and often involves
 looking out for those more junior.
 
-• Develop technical proficiency where applicable - continuously improve skills in statistical
+• **Develop technical proficiency where applicable -** continuously improve skills in statistical
 software, coding, research methods, and relevant technologies.
 
-• Practice patience - robust science sometimes takes time, and that's simply how it goes.
+• **Practice patience -** robust science sometimes takes time, and that's simply how it goes.
 
-• Advocate for your needs - including personal and career goals.
+• **Advocate for your needs -** including personal and career goals.
 
-• Respect individual differences - honor each other's strengths, weaknesses, differences, and
+•** Respect individual differences -** honor each other's strengths, weaknesses, differences, and
 beliefs.
 
-• Maintain excellence while having fun - enjoy the research process.
+• **Maintain excellence while having fun -** enjoy the research process.
 
-• Show respect for others' time and work - be reliable and show up, keep your promises, apologize
+• **Show respect for others' time and work - **be reliable and show up, keep your promises, apologize
 when you fall short and do better next time.
+
+
+# The small picture
+
+## Professional Behavior
+o **Attendance in the lab is mandatory -** Professional behavior requires, at minimum, showing
+up. Regular and consistent presence at the lab or designated work locations is a fundamental
+requirement.
+
+o **Reliability builds trust -** Consistent attendance and dependable presence are essential for
+successful research collaboration, individual growth, and maintaining fairness within the
+team.
+
+o** Punctuality matters -** Arrive on time for all scheduled meetings, experiments, and
+commitments. Respect others' time by honoring your commitments.
+
+o **Productive dialogue encouraged -** Professional discussions about research, methodologies,
+and scientific developments contribute to a collaborative learning environment.
+
+o **Respectful interactions -** Maintain courteous and professional communication with all team
+members, regardless of hierarchy or role
