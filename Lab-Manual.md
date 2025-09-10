@@ -2,7 +2,7 @@
 
 The Lab Manual of the Neuroimaging and Translational Psychiatry Lab, Faculty of Medicine, University of Geneva
 
-# * Welcome
+# **Welcome**
 
 Welcome to the Neuroimaging and Translational Psychiatry lab aka “The Bègue Lab” at the
 Faculty of Medicine in the University of Geneva!
@@ -30,7 +30,7 @@ person's role, responsibilities and percentage of contract and allows to promote
 standards for professional behavior across all lab members.
 
 
-# * Acknowledgments
+## Acknowledgments
 
 The first time I ever thought about a manual was just before setting-up the lab. Then, during my
 EMBO leadership course, we were all encouraged to draft a manual for outlining values,
@@ -47,7 +47,7 @@ wisdom from experienced lab leaders.
 Now, as the lab is growing, I think it is time to bring the Manual to life.
 
 
-# * The lab big picture – our lab values
+# **The lab big picture – our lab values**
 
 ## Commitment to open and honest science
 
