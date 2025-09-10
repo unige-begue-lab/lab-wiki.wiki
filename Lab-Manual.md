@@ -2,7 +2,7 @@
 
 The Lab Manual of the Neuroimaging and Translational Psychiatry Lab, Faculty of Medicine, University of Geneva
 
-# **Welcome**
+# Welcome
 
 Welcome to the Neuroimaging and Translational Psychiatry lab aka “The Bègue Lab” at the
 Faculty of Medicine in the University of Geneva!
@@ -46,8 +46,7 @@ wisdom from experienced lab leaders.
 
 Now, as the lab is growing, I think it is time to bring the Manual to life.
 
-
-# **The lab big picture – our lab values**
+# The lab big picture – our lab values
 
 ## Commitment to open and honest science
 
@@ -107,8 +106,7 @@ beliefs.
 • **Show respect for others' time and work -** be reliable and show up, keep your promises, apologize
 when you fall short and do better next time.
 
-
-# * The small picture
+# The small picture
 
 ## Professional Behavior
 o **Attendance in the lab is mandatory -** Professional behavior requires, at minimum, showing
@@ -126,5 +124,99 @@ o **Productive dialogue encouraged -** Professional discussions about research, 
 and scientific developments contribute to a collaborative learning environment.
 
 o **Respectful interactions -** Maintain courteous and professional communication with all team
-members, regardless of hierarchy or role
+members, regardless of hierarchy or role.
+
+## Communication and Workplace Culture
+**Professional communication :** We encourage open dialogue about research, methodologies, and
+scientific developments as these conversations contribute to our collaborative learning
+environment. We ask everyone to maintain courteous and professional communication with all
+team members, regardless of hierarchy or role.
+
+**Creating a supportive environment :** While we welcome brief personal exchanges that help build
+collegial relationships, we ask that these don't interfere with work productivity. We encourage
+social conversations during appropriate times and locations rather than during focused work
+periods, and we ask everyone to maintain appropriate boundaries between personal and
+professional relationships.
+
+**What we ask you to avoid :** To maintain our supportive research environment, please avoid
+discussing personal information about colleagues, spreading unverified information, or engaging
+in speculative conversations about others. We also need everyone to be mindful that
+conversations that breach patient confidentiality, reveal proprietary research information, or
+discuss sensitive lab matters with unauthorized individuals are strictly prohibited. Excessive
+personal conversations or loud discussions that disrupt others' concentration should also be kept
+to break times and common areas.
+
+**Resolving conflicts :** When work-related concerns arise, we encourage addressing them directly
+with the relevant person when appropriate. If direct resolution isn't possible, please involve
+supervision rather than other team members. We're here to help mediate and find solutions that
+work for everyone.
+
+## Absence notifications: “To be or not to be… in the lab”
+
+All absences - whether planned or unexpected, and for any reason - must be communicated and
+recorded. Even if you may have communicated orally to Indrit, you can be assured that I will
+forget, the absences still need to be recorded according to the procedures outlined below.
+
+_Planned Absences_
+
+Please refer to our Working Hours and Time Off sections for guidance on requesting time off in
+advance. We require advance notice to help us plan effectively, and approval should be obtained
+before finalizing personal or professional plans that require absence.
+
+_Unexpected Absences or Delays_
+
+We understand that life happens - illness, emergencies, and transit issues are part of life. When
+unexpected absences occur:
+
+• Contact Indrit as soon as you're able - the sooner the better for planning purposes
+
+• Inform relevant team members via Basecamp so everyone stays informed
+
+• Record the absence in the Basecamp Schedule for our records
+
+**Health-related absences :** If you're unwell, please focus on getting better first. We don't expect
+immediate communication when you're truly unable, but please let us know as soon as your
+condition allows. For health-related absences longer than three days, we'll need a medical
+certificate as per university policy.
+
+**Accountability :** While we understand that occasional absences are normal, ongoing patterns of
+undeclared or unrecorded absences will need to be addressed through our departmental
+procedures. If recurring absence patterns develop, we may need documentation (including
+medical certification) starting from the first day of any new absence to help us understand and
+support your needs. Please be mindful that you are in charge of declaring, recording, or justifying
+absences – if you repeatedly fail to this, this will trigger escalation procedures, that may include
+discussion with Indrit, with the hierarchy in the department of psychiatry and in the faculty of
+medicine.
+
+_Public holidays_
+
+You're not expected to work during public holidays - these are important times for rest and
+personal life. For paid employees (postdocs and research assistants without thesis) at part time,
+public holiday entitlement is calculated proportionally based on your employment percentage.
+
+For example: 80% employment means you're entitled to 80% of annual public holidays, 25%
+employment means 25% of annual public holidays. If you work at 50%, and there are 10 public
+holidays, you only get 5.
+
+Please document your chosen holidays in Basecamp and communicate them to the team so we
+can plan accordingly.
+
+_Workspace etiquette_
+
+Our lab is a shared space, and we appreciate everyone's thoughtfulness in making it comfortable
+for all:
+
+• **Health first -** Please don't come to work if you're sick. Keeping everyone healthy benefits
+us all. If you're unwell, update Basecamp and notify Indrit.
+
+• **Dress comfortably -** Our lab environment is pretty laid back (but please avoid coming in
+beach gear 😉), though we do ask for professional attire (i.e. simple smart casual) when
+interacting with participants or presenting work in conferences.
+
+• **Space coordination -** Please book your workspace and notify Indrit if you have concerns,
+issues, or need additional space.
+
+• **Shared responsibility -** Keep your workspace clean and organized, leave shared
+computers ready for the next user, and store personal items in designated areas.
+
 
