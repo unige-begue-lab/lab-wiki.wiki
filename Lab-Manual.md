@@ -219,4 +219,104 @@ issues, or need additional space.
 • **Shared responsibility -** Keep your workspace clean and organized, leave shared
 computers ready for the next user, and store personal items in designated areas.
 
+## Working hours
 
+We recognize that peak productivity happens at different times for different people. However,
+we also value collaboration, team coordination, and professional reliability.
+
+_Standard working week_
+
+o **Paid employees** (research assistants without thesis, postdocs, maitre assistants etc. you get
+the idea): 40 hours/week following Canton of Geneva standards.
+
+> **This is:** 08h30–17h00 or 09h00–17h30 with 30-minute lunch break, pro-rated
+according to your contract percentage.
+
+o **Graduate students:** We expect daily presence in the lab, with most time dedicated to
+research and some time for coursework and independent learning.
+
+
+## Core hours: 10:00 AM – 16h00 PM, Monday to Friday
+
+**We expect everyone to be in the lab during core hours.** These are our collaborative hours when
+everyone is expected to be available for meetings, spontaneous discussions, and teamwork. The
+core hours are proportional to each person's role, responsibilities and percentage of contract,
+and is particularly reinforced for paid employees, as per prior agreement with Indrit.
+
+We understand you may sometimes need focused, uninterrupted work time during these hours -this is perfectly acceptable and encouraged for productivity. Just let your colleagues know when you need deep work time, while balancing this with collaborative availability as this should not become the default for the majority of core hours.
+
+**Why core hours matter:** The expectation to be around in the lab during core hours means that
+people may depend on you even if they haven't told you explicitly. Thus, the expectation in the
+Bègue lab is that lab members should assume others might need them during these designated
+times, even without explicit notification of that dependency. By being present during core hours,
+you're contributing to the collaborative spirit that makes our research possible.
+
+**Flexibility within core hours:** If you need to be away during core hours, please email Indrit in
+advance and record it in Basecamp's "Notification of absences" section. This helps everyone stay
+informed and plan accordingly. This applies even if you've already spoken with Indrit directly.
+However, I will note that, consistent absence during core hours without prior arrangement is
+unprofessional.
+
+## Flexible schedule
+
+Beyond core hours, you're welcome to work early mornings, evenings, or weekends as suits your
+productivity and life circumstances. Remote work is possible for computational tasks but should
+remain the exception rather than the rule. International collaborations may occasionally require
+meetings outside normal hours.
+
+In the Bègue lab, flexible working conditions **are earned through demonstrated reliability and**
+**consistent adherence** to core expectations, described in this manual.
+
+## Holidays and time off requests
+
+To help us plan effectively and ensure smooth lab operations, we ask that all holiday-related time
+off follow our advance notice policy:
+
+- Single-day absences (personal days, long weekends): At least 2 weeks advance notice
+- Multi-day absences (vacations, conferences, extended leave): At least 4 weeks
+advance notice.
+
+This applies especially around public holidays and common vacation periods (e.g., July–August,
+December), when scheduling pressure is higher. For complex projects (i.e. randomized clinical
+trials), coordination for vacation may be required as long as 3 months in advance.
+
+Before submitting a request, please discuss with your team collaborators and direct supervisors
+to clarify:
+
+• Whether your absence affects any deliverables or deadlines
+
+• Who will cover ongoing responsibilities during your absence
+
+• What needs to be handed off, paused, or delegated
+
+Once you've coordinated with your team, please send an email to Indrit with:
+
+_Subject line: Time Off Request – [Your Name] – [Dates]_
+
+_Include:_
+
+_▪ Dates of absence_
+
+_▪ Your availability (fully offline or partially reachable)_
+
+_▪ Outcome of team discussion (e.g., "Task XY coverage confirmed by XX")_
+
+_▪ Reason for absence (conference, medical, holiday, etc.)_
+
+_▪ Please wait for confirmation before finalizing travel or personal plans. If scheduling_
+_conflicts arise (multiple team absences), Indrit may suggest adjustments to ensure_
+_adequate lab coverage._
+
+
+**After Approval**
+
+Once your time off is approved:
+
+- Post a brief announcement via Basecamp Message Board ('Notification of absences'),
+tagging Indrit and relevant collaborators.
+
+- Add the dates to Basecamp Schedule/Outlook for everyone's visibility.
+
+We appreciate your cooperation in following these procedures - they help us maintain our
+research momentum while ensuring everyone gets the time off they need for rest, professional
+development, and personal commitments.
