@@ -320,3 +320,86 @@ tagging Indrit and relevant collaborators.
 We appreciate your cooperation in following these procedures - they help us maintain our
 research momentum while ensuring everyone gets the time off they need for rest, professional
 development, and personal commitments.
+
+
+# Communication
+
+Effective communication is the backbone of successful research collaboration. We use multiple
+channels depending on the urgency and nature of the communication.
+
+_Basecamp as Lab Notebook_
+
+Basecamp serves as our shared lab notebook and project tracker. Just like a traditional paper lab
+notebook, documentation here must be clear, complete, and auditable - this helps protect your
+work and ensures our research maintains the highest standards.
+
+_Documentation standards_
+
+We ask you to record what you did, how you did it, and the outcomes. This includes experiments,
+analyses, scripts, and major decisions.
+Remember that Basecamp is considered part of our official research record, so your careful
+documentation contributes to the lasting value of our research.
+
+_Project structure_
+
+Each project has a dedicated Basecamp space, created and organized by Indrit to help keep
+everything well-organized and accessible.
+
+_Weekly progress reporting_
+
+We've found that weekly progress updates help everyone stay connected and provide valuable
+reflection time for you:
+
+o You are expected to post a weekly progress update using the "Message" tool within your
+project - this helps you reflect on your work and allows asynchronous progress tracking
+
+o Set a recurring To-Do as a helpful reminder and notify Indrit when the update is posted
+
+o Present your results in document file (i.e. powerpoint), updated weekly and stored in the
+Basecamp "Docs & Files" section of your project
+
+o Use clear file naming (e.g., Progress_[YourName]_YYYYMMDD.pptx)
+
+o Use versioning to preserve history and track your development over time
+
+_Goal setting and task management_
+
+We are expected you to maintain your own To-Do lists, organized into sub-tasks using
+Basecamp's nested "sub-todo" feature. This helps you break down larger goals and track your
+own workflow effectively. Please mark To-Dos as complete only when the work is properly
+documented (with analysis reports in PPT files or internal posts).
+
+_Ownership and independence_
+
+Project-level goals are usually defined with Indrit. We then expect you to decompose those into
+actionable steps, identify appropriate tools and methods, and carry out the work. We encourage
+you to use all available resources: the literature, colleagues, and your own notes. Please ask for
+guidance when needed—but don't expect step-by-step instructions for each task, as developing
+independence is an important part of your professional growth.
+
+_One-on-One meeting preparation_
+
+To make our meetings as productive as possible:
+
+o Prepare an agenda or reason for each scheduled one-on-one
+
+o Post it at least 1 hour in advance, ideally outlining: what worked, what didn't, what's next
+
+o Prepare slides that you update as your project advances. Results should be dated and
+versioned.
+
+o Tag Indrit in the post. If you need to revise it later, please clearly indicate the update (e.g.,
+version label or timestamp)
+
+_Availability and communication windows_
+
+We expect everyone to be reachable via Basecamp during working hours (~9 AM–5 PM, Mon–
+Fri). Here are our response expectations:
+
+o During work hours: respond to posts or messages requiring your input the same day.
+
+o If contacted on a holiday or your day off: respond the next working day.
+
+o Messages sent outside of work hours (evenings/weekends): no reply expected until the
+next work day.
+
