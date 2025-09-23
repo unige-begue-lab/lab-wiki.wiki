@@ -126,7 +126,7 @@ and scientific developments contribute to a collaborative learning environment.
 o **Respectful interactions -** Maintain courteous and professional communication with all team
 members, regardless of hierarchy or role.
 
-## Communication and Workplace Culture
+### Communication and Workplace Culture
 **Professional communication :** We encourage open dialogue about research, methodologies, and
 scientific developments as these conversations contribute to our collaborative learning
 environment. We ask everyone to maintain courteous and professional communication with all
@@ -403,3 +403,253 @@ o If contacted on a holiday or your day off: respond the next working day.
 o Messages sent outside of work hours (evenings/weekends): no reply expected until the
 next work day.
 
+_Notification management_
+
+You're encouraged to disable Basecamp notifications during evenings and weekends to maintain
+healthy work-life balance. 
+
+
+**Please note:**
+
+**My work is anywhere from 60-80 hours/week, thus I will post whenever I find the time.**
+I do not expect a response until regular hours resume.
+Don’t expect it from me either.
+
+To adjust notifications: → Go to your Basecamp settings → Notification preferences.
+
+_Emergencies and urgent/rapid Channels_
+
+For urgent issues (tight deadlines, conference logistics, critical problems), contact will be made
+via WhatsApp or phone, and we expect the same from you when urgent issues arise.
+
+If you're not comfortable with WhatsApp use for lab communication, please let Indrit know so
+we can arrange alternatives.
+
+Please ensure your emergency contact information is always current.
+
+### Email
+
+We use email primarily for formal communications, meeting scheduling, and external
+correspondence.
+
+Please check email regularly during business hours and respond the same day if input is
+requested.
+
+For part-time workers, please respond the next working day if emails are sent outside your
+scheduled work days.
+
+We appreciate clear, descriptive subject lines and including relevant lab members in important
+discussions.
+
+### Basecamp (again)
+
+Use Basecamp for quick questions, informal discussions, and lab announcements, making sure to
+use appropriate categories. For personal or sensitive topics, direct messages are the best choice.
+
+
+### Communication with me
+
+I am usually busier than I'd like to be, so I need your help to stay organized and involved. Some
+general rules:
+
+o **Be proactive —** tell me what you need. Come knock on my door, email me to set up meetings, or catch me before/after lab meeting. But be strategic, check for a response to your question first!
+
+o **Use calendar invitations if you want to meet with me or when you’re organizing a meeting where we both are present.** Unless a meeting is on my calendar, it probably won't happen. Please include Zoom links when meeting virtually.
+
+o **How to present information effectively to me.**
+With time, I have realized that I prefer information presented to me in a certain way. Note that different PI have their own ways of treating information. Concerning me :
+
+* **For data analyses, lead with the big picture and outcomes** - Start with context of results, then overarching themes, then results, conclusions, or what you need, then provide supporting details. Something like this: context of analyses → overarching themes → results/conclusions → supporting details. Don’t just assume that I remember precisely where we left off the last time.
+
+* **When something is urgent, outcome comes first** - Don't bury important findings or critical issues in lengthy explanations.
+
+* **Structure your updates clearly -** Use headlines, bullet points, or clear sections so key information is easy to find.
+
+* **Be concise but complete** - Provide enough context for understanding without overwhelming detail. Don’t write lengthy mails. Shopping lists work for me, if I need details, I will ask you.
+
+
+
+### My Door Policy
+
+Metaphorically my door is always open, but sometimes it's physically closed:
+
+o **If we have a meeting scheduled**, please knock! I should be available.
+
+o **If we don't have a meeting scheduled**, a closed door generally means I'm writing or in focused work mode. Unless it's urgent, please send a message or try another time
+
+## Feedback & Mentorship
+
+We believe in continuous growth through constructive feedback that works in all directions - from supervisors to trainees, between peers, and from trainees to supervisors.
+
+Our approach includes regular check-ins through scheduled meetings to discuss progress, challenges, and goals, with weekly one-on-one sessions for active project review and problemsolving, monthly broader discussions about research direction and professional development, and quarterly goal-setting and achievement assessment meetings.
+
+In this lab everyone is encouraged not to wait for scheduled meetings if they need help or have concerns, addressing issues promptly before they become larger problems and seeking guidance on both technical and professional matters using appropriate communication channels based on
+urgency and complexity.
+
+Professional development is supported through regular discussions about career goals and skill development, identification of training opportunities, workshops, and conferences, mentorship matching for specialized skill development, and support for networking and professional society participation.
+
+Our feedback culture emphasizes a constructive approach that focuses on specific behaviors and outcomes rather than personal characteristics, timeliness in providing feedback close to relevant events for maximum impact, reciprocal respect that creates safe spaces for honest dialogue in all directions, and an action-oriented approach that translates feedback into concrete development plans and measurable goals.
+
+## What you should expect from me
+
+**Principal Investigator (Indrit Bègue)**
+
+You can expect me to:
+
+- Have a vision of where the lab is going and communicate it clearly
+
+- Care about your well-being
+
+- Support your career development, including writing letters of recommendation, introductions to other scientists, and promoting your work
+
+- Support your personal growth by giving you flexibility in working hours and environment, along with appropriate autonomy
+
+- Make time to meet with you regularly, read your manuscripts, and discuss science
+
+- Provide timely, constructive feedback on your work
+
+- Be available for regular meetings and impromptu discussions
+
+- Advocate for your work and contributions within the broader scientific community
+
+- Model the values and practices we expect in the lab
+
+## What I expect from Postdoctoral Researchers
+
+I expect postdocs to move towards being more PI-like, including:
+
+- **Research Leadership:** Develop your identity and a research program that complements our lab goals
+
+- **Professional Development:** Give talks, do teaching, write grants and fellowships, and build your research profile
+
+- **Collaboration Boundaries:** Please do not engage in projects or supervision of research assistants from other labs without my prior agreement for three main reasons: First, external supervision may create time management issues by diverting your attention from primary lab responsibilities and research commitments. Second, it could lead to authorship complications if these are not addressed beforehand. Third, it may generate scheduling conflicts and competing demands, potentially compromising your ability to fulfill core lab
+obligations and maintain focus on your designated research priorities. Talk to me if you have questions.
+
+- **Mentorship:** Mentor graduate and undergraduate students in the lab when they need guidance - this is an important part of your professional development
+
+- **Leadership:** Take on leadership roles in collaborative projects and help drive lab initiatives
+forward
+
+- **Teaching:** Engage in teaching opportunities to develop your pedagogical skills and contribute to academic mission
+
+- **Dissemination:** Present your work at departmental events, other labs (when invited), and conferences
+
+- **Networking:** Build professional networks within and outside the lab to advance your career
+
+- **Strategic Planning:** Plan thoughtfully for your next career step and discuss your goals with me regularly.
+
+### Data, code, and intellectual property expectations for postdocs
+
+_What belongs to the Lab:_
+
+- All raw data collected and code developed using lab resources, funding, and facilities
+
+- Databases, participant lists, and research infrastructure
+
+- Lab notebooks and detailed project documentation
+
+- Ongoing project materials and access to study participants
+
+_What you develop and can take:_
+
+- Expertise, knowledge, and methodological skills gained during your time here
+
+- Professional networks and collaborative relationships
+
+- General analytical approaches and research methods (not proprietary to specific studies)
+
+- Published results with proper attribution
+
+- The right to continue collaboration on projects you contributed to
+
+_Intellectual property:_
+
+- Analyses, interpretations, and publications are typically collaborative work
+
+- Novel methodological developments may be shared IP depending on your level of conceptual contribution.
+
+_Your responsibilities:_
+
+- Ensure all work is thoroughly documented for lab continuity.
+
+- Transfer working datasets and code to lab repositories before departure (see also Offboarding).
+
+- Maintain proper backup copies of all research materials at the lab.
+
+- Respect confidentiality agreements and data use restrictions : don’t use the data beyond what has been agreed to without prior authorization.
+
+- Continue collaboration on publication of work initiated during your postdoc or notify when you cannot commit to the publication process early on.
+
+_Ongoing rights:_
+
+- You retain the right to discuss and build upon your research in future positions
+
+- You can continue as co-author on papers from work you contributed to substantially
+
+- You may reference your work here in future grant applications and presentations (with proper attribution). These expectations ensure that research can continue seamlessly while respecting your intellectual contributions and supporting your career development.
+
+## What I expect from Graduate Students
+
+I expect graduate students to generally be in the lab during 9:00–17:00 for research, while also fulfilling your coursework requirements during this time. Data, code, and intellectual property expectations for postdocs, also apply to you.
+
+**Your Core Responsibilities:**
+
+- **Deep expertise:** Develop expertise in your research area like the back of your hand - become the lab expert on your topic
+
+- **Project ownership:** Own your dissertation project while seeking guidance when needed - this balance is crucial for your development
+
+- **Funding:** Seek out and apply for fellowships and awards (including travel awards) to support your research and professional development
+
+- **Dissemination:** Present your work at conferences and work steadily toward publications
+
+- **Lab contribution:** Contribute to lab operations and mentor undergraduate students. The same limitations regarding mentoring students from other labs apply to you as well. See Collaboration Boundaries for postdocs. Talk to me if you have questions.
+
+- **Professional skills:** Develop essential skills including writing, presenting, reviewing, statistical analysis, and clinical trial knowledge
+
+- **Progress management:** Maintain steady progress toward degree milestones and communicate any concerns early so we can address them together
+
+- **Academic balance:** Balance coursework with research, prioritizing research as you advance through the program 
+
+**Your journey:** By the time you complete your degree, and in line with yur profile, you should know how to manage clinical trials and/or conduct statistical analyses and/or use relevant research software, and/or perform thorough literature reviews, and/or design experiments and analyses, and communicate your findings effectively. In the beginning, the learning curve is steep - we have all been there - but it's all worth it, I promise.
+
+## What I expect from research assistants
+
+I expect research assistants not pursuing a thesis to use their time efficiently to support the projects to which they are assigned.
+
+**Responsibilities may include:**
+
+- Participant recruitment and scheduling
+
+- Data collection and entry
+
+- Supporting other lab members with their projects
+
+- Administrative tasks and database management
+
+- Literature searches and preliminary analysis support
+
+- Performing analyses
+
+**Additional Expectations:**
+
+- **Proactive communication** - Alert immediately if you cannot fulfill scheduled responsibilities
+
+- **Attention to detail** - Research data is irreplaceable; accuracy in data collection and entry is critical
+
+- **Professional demeanor** - Represent the lab professionally in all interactions with participants and collaborators
+
+- **Confidentiality adherence** - Strictly maintain patient and research confidentiality at all times
+
+- **Learning orientation** - Ask questions, seek feedback, and demonstrate genuine interest in developing research skills
+
+- **Flexibility** - Adapt to changing project needs and priorities as research demands evolve
+
+
+## What I expect from undergraduate students
+
+I expect undergraduates to be utterly reliable and willing to help with whatever projects need assistance. At minimum, reliability means showing up on time and maintaining your scheduled commitments without fail. Undergraduate positions serve as valuable learning opportunities where you gain exposure to research methodologies while providing essential support to ongoing studies.
+
+**What this means:** Your reliability directly impacts our ability to conduct research effectively. We understand you're learning, and we're here to teach you, but we also depend on you to be consistent and committed. This experience will serve you well whether you continue in research
+or pursue other career paths.
+
+**Growth opportunities:** Undergraduate research assistants who demonstrate exceptional reliability and competence may be considered for increased responsibilities and potential thesis supervision opportunities as you progress in your studies.
