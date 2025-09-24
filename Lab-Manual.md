@@ -653,3 +653,152 @@ I expect undergraduates to be utterly reliable and willing to help with whatever
 or pursue other career paths.
 
 **Growth opportunities:** Undergraduate research assistants who demonstrate exceptional reliability and competence may be considered for increased responsibilities and potential thesis supervision opportunities as you progress in your studies.
+
+
+
+# Authorship Policy 
+
+**Our approach to fair authorship**
+
+The goal here is to **define fair, transparent, and consistent criteria for assigning authorship on scientific manuscripts arising from work conducted in the lab**.
+
+Authorship is **decided by scientific merit - there are no shortcuts to this**. We follow the International Committee of Medical Journal Editors (ICMJE) guidelines to ensure our practices align with established academic standards. You can find the full recommendations at: https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-therole-of-authors-and-contributors.html
+
+**ICMJE Authorship Criteria**
+
+The ICMJE recommends that authorship be based on the following 4 criteria. All four must be met:
+
+- Substantial contributions to the conception or design of the work; or the acquisition, analysis, or interpretation of data for the work; AND
+
+- Drafting the work or reviewing it critically for important intellectual content; AND
+
+- Final approval of the version to be published; AND
+
+- Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved
+
+
+**Additional authorship guidelines**
+
+In addition to being accountable for the parts of the work they've done, an author should be able to identify which co-authors are responsible for specific other parts of the work. Authors should also have confidence in the integrity of the contributions of their co-authors.
+
+**Key principles:**
+
+- All those designated as authors should meet all four criteria for authorship
+
+- All who meet the four criteria should be identified as authors
+
+- Those who do not meet all four criteria should be acknowledged rather than listed as authors
+
+- All individuals who meet the first criterion should have the opportunity to participate in the review, drafting, and final approval of the manuscript
+
+**Planning and collaboration**
+
+**Early planning:** The individuals who conduct the work are responsible for identifying who meets these criteria and ideally should do so when planning the work, making modifications as appropriate as the work progresses.
+
+**Encouraging collaboration:** We encourage collaboration and co-authorship with colleagues in the locations where the research is conducted. Good science often benefits from diverse perspectives and expertise.
+
+**Changes to authorship:** If authors request removal or addition of an author after manuscript submission or publication, journal editors will seek an explanation and signed statement of agreement for the requested change from all listed authors and from the author to be removed
+or added.
+
+**Documentation and evidence**
+
+**Basecamp as evidence:** Documenting your work on Basecamp serves as important evidence of your contributions to projects. Your weekly reports, project updates, and documented analyses all contribute to the record of your scientific involvement.
+
+**Decision support:** When authorship decisions are unclear or disputed, I will use weekly reports and Basecamp documentation to help make fair decisions based on the actual contributions made to the work.
+
+**Transparency:** We believe that clear documentation throughout the research process helps ensure fair authorship decisions and reduces potential conflicts. Your consistent engagement with our documentation systems supports this goal.
+
+**Our commitment**
+
+We are committed to making authorship decisions that accurately reflect scientific contributions and follow established academic standards. If you have questions about authorship expectations for a specific project, please discuss them early and openly. It's much easier to clarify
+expectations at the beginning of a project than to resolve disputes after the work is complete.
+
+
+## Author Order
+
+- **First author:** Usually the individual who made the largest intellectual and experimental contribution and leads manuscript writing. This often but not always coincides with the author that brings the manuscript across the finish line (see section on Authorship and Unfinished work).
+
+- **Last author:** Typically, the senior researcher or group leader who oversaw the project.
+
+- **Middle authors:** Ordered by relative contribution, as agreed by all authors.
+
+- **Co-first authorship:** May be considered if contributions are equal; must be discussed early and justified.
+
+- **The corresponding author** is the one individual who takes primary responsibility for communication with the journal during the manuscript submission, peer-review, and publication process. The corresponding author typically ensures that all the journal's administrative requirements, such as providing details of authorship, ethics committee approval, clinical trial registration documentation, and disclosures of relationships and activities are properly completed and reported, although these duties may be delegated to one or more co-authors. The corresponding author should be available throughout the submission and peer-review process to respond to editorial queries in a timely way, and should be available after publication to respond to critiques of the work and cooperate with any requests from the journal for data or additional information should questions about the paper arise after publication.
+
+## When to decide about authorship
+
+**Authorship discussions should occur at project initiation**. If authors continue to contribute substantially according to ICMJE criteria, their authorship position will be appropriately recognized and maintained in the final published manuscript. Please be aware that authorship is based on scientific merit and contributions : therefore, it **may be revisited at key milestones to maintain scientific merit**. First, research projects often develop in unexpected directions, and team members' contributions may change significantly from the initial plan. Someone who was expected to have a minor role might end up making substantial intellectual contributions, while others might contribute less than originally anticipated. Second, the actual scientific contributions that emerge during the research process and are reflected in the final manuscript may differ from what was planned. New analyses, unexpected findings, or substantial analyses can shift who has made the most substantial contributions to the work.
+
+**Proper documentation allows fair scientific merit distribution**. In addition, the depth and quality of contributions become clearer as the work progresses – substantial improvements that raise the future publications chances for high impact journals are appropriate grounds for revisiting initial plans. In fact, what seemed like a major contribution during planning might prove to be routine, while other work might prove to be more intellectually significant than initially recognized. Third, research often benefits from additional expertise, and new collaborators may join the project and make substantial contributions that warrant authorship. Fourth, the process of writing and revising often reveals who can and will participate meaningfully in the critical intellectual review and improvement of the work - a key authorship criterion. Ultimately, regular reassessment ensures that authorship reflects the actual scientific contributions made, not just the initial plans, for a fair recognition of everyone involved.
+
+Key milestones include :
+
+- Draft manuscript preparation
+
+- Major revisions after peer review
+
+- Addition of new contributors
+
+
+## Authorship and unfinished work
+
+When leaving the lab with unfinished manuscripts you have to be aware of the following considerations:
+
+- Authorship reflects relative contributions to the final published work. If you're departing before publication, your continued authorship position depends on the nature of required revisions (see also point above). As a general rule, try to complete major analyses and prepare the most complete version of the manuscript as possible before departing.
+
+- Minor, writing-based revisions or small analyses easily completed by others typically allow you to retain first authorship.
+
+- However, note that major revisions requiring substantial new analyses and methodological changes, or significant pivots in the manuscript or major editing (list as an example and is not exhaustive) may shift the contribution balance and potentially affect authorship order (see above).
+
+- If you don't want to pursue the revisions or cannot commit to the full publication process, be aware that, like most things in life, there are no fast tracks to maintaining first authorship - the work will need to be completed by others, which will affect authorship order.
+
+- While **I will make every effort to include departing authors meaningfully**, understand that **authorship is ultimately determined by final contributions** to the published work, and **this uncertainty is an inherent risk of leaving with incomplete (aka unpublished) projects.**
+
+
+To avoid this :
+
+**Before departure**
+
+- **Complete major analyses** - Finish all substantial data analysis and interpretation work before leaving
+
+- **Prepare the most complete manuscript version possible** - Draft as much of the manuscript as you can, including results, discussion, and conclusions
+
+- **Finish methodological development** - Complete any novel methodological work rather than leaving it partially implemented
+
+- **Document everything thoroughly** - Ensure your work is well-documented so others can understand and build upon it
+
+**Commit to post-departure collaboration**
+
+- **Stay responsive to revision requests** - Maintain communication and respond promptly to reviewer feedback
+
+- **Perform full revisions yourself (mandatory in case you are first author)** - Take responsibility for addressing reviewer comments and making requested changes
+
+- **Prioritize projects** - Focus on bringing your most important projects to near completion before leaving
+
+- **Start early** - Begin manuscript preparation well before your departure date
+
+- **Continue writing and analysis tasks** - Complete any additional writing or analysis requested by reviewers
+
+- **Maintain regular communication** - Stay engaged with the lab throughout the publication process until completion
+
+**Strategic planning**
+
+- **Plan publication timeline before departure** - Discuss realistic timelines for completion with the PI
+
+- **Assess your post-departure availability** - Honestly evaluate whether you can commit to the full publication process
+
+- **Prioritize projects** - Focus on bringing your most important projects to nearcompletion before leaving
+
+- **Start early** - Begin manuscript preparation well before your departure date
+
+
+_**The core message is : the best way to avoid this risk is to not leave with unfinished projects : either complete them before departure or commit fully to post-departure collaboration until publication.**_
+
+**Mandatory acknowledgments**
+
+All publications from the Bègue lab must include acknowledgments for:
+
+- Platforms in which the data was acquired (for example: https://mri.fcbg.ch/wpcontent/uploads/2025/01/F2adm_241206_MRI_Use_Policy_And_Agreement_RMA.pdf)
+
+- Funding bodies
