@@ -794,11 +794,11 @@ _Version: 1.0_
 
 Contact Information:
 
-**Indrit Bègue**
+Indrit Bègue
 
-**Faculty of Medicine**
+Faculty of Medicine
 
-**University of Geneva**
+University of Geneva
 
 _This manual is licensed under Creative Commons Attribution-NonCommercial 4.0 International License._
 _For other PIs: feel free to adapt it for your own lab with appropriate attribution._
