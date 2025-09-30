@@ -4,9 +4,12 @@
 
 **Lab Manual**
 
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Welcome](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#welcome)
+* [The Lab big picture - our lab values](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#the-lab-big-picture--our-lab-values)
+* [The small picture](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#the-small-picture)
+* [Communication](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#communication)
+* [Authorship Policy](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#authorship-policy)
+* [Code of Conduct](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#code-of-conduct)
+* [Offboarding](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#offboarding)
+* [Final Notes](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#final-notes)
 
