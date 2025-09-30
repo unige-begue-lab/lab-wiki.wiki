@@ -4,45 +4,24 @@ The Lab Manual of the Neuroimaging and Translational Psychiatry Lab, Faculty of 
 
 # Welcome
 
-Welcome to the Neuroimaging and Translational Psychiatry lab aka “The Bègue Lab” at the
-Faculty of Medicine in the University of Geneva!
+Welcome to the Neuroimaging and Translational Psychiatry lab aka “The Bègue Lab” at the Faculty of Medicine in the University of Geneva!
 
-We're thrilled to have you join our research community. Our lab is dedicated to advancing our
-understanding of brain and mental health through rigorous scientific inquiry, and we're
-committed to creating an environment where everyone can thrive, learn, and contribute
-meaningfully to psychiatry and translational medicine.
+We're thrilled to have you join our research community. Our lab is dedicated to advancing our understanding of brain and mental health through rigorous scientific inquiry, and we're committed to creating an environment where everyone can thrive, learn, and contribute meaningfully to psychiatry and translational medicine.
 
-This manual serves as your guide to lab culture, expectations, and procedures. It's designed to
-help you understand how we work together, what we expect from each other, and how to make
-the most of your time with us. Whether you're here as an undergraduate researcher, graduate
-student, postdoc, or visiting scholar, this manual will help you navigate lab life successfully.
+This manual serves as your guide to lab culture, expectations, and procedures. It's designed to help you understand how we work together, what we expect from each other, and how to make the most of your time with us. Whether you're here as an undergraduate researcher, graduate student, postdoc, or visiting scholar, this manual will help you navigate lab life successfully.
 
-Our lab philosophy centers on excellence, integrity, collaboration, commitment and diversity.
-We believe in doing rigorous science while maintaining a supportive, inclusive environment
-where everyone feels valued and empowered to do their best work.
+Our lab philosophy centers on excellence, integrity, collaboration, commitment and diversity. We believe in doing rigorous science while maintaining a supportive, inclusive environment where everyone feels valued and empowered to do their best work.
 
-Please read this manual thoroughly when you join the lab, and don't hesitate to ask questions
-about anything that needs clarification.
+Please read this manual thoroughly when you join the lab, and don't hesitate to ask questions about anything that needs clarification.
 
-This manual is a living document that evolves with our lab, so your feedback and suggestions for
-improvements are always welcome. This manual applies to everyone, proportional to each
-person's role, responsibilities and percentage of contract and allows to promote consistent
-standards for professional behavior across all lab members.
+This manual is a living document that evolves with our lab, so your feedback and suggestions for improvements are always welcome. This manual applies to everyone, proportional to each person's role, responsibilities and percentage of contract and allows to promote consistent standards for professional behavior across all lab members.
 
 
 ## Acknowledgments
 
-The first time I ever thought about a manual was just before setting-up the lab. Then, during my
-EMBO leadership course, we were all encouraged to draft a manual for outlining values,
-expectations and other important instructions. Thus, I did what every normal person would do –
-look around and see how other people are doing. Therefore, this manual draws very heavily (and
-at times, plain copy-paste) from other brilliant scientists and leaders, specifically the Peelle Lab
-Manual (http://jpeelle.net/peellelab_manual.pdf), the Aly Lab Manual (https://github.com/alylab/labmanual), adapting their excellent frameworks for/into our specific research context.
+The first time I ever thought about a manual was just before setting-up the lab. Then, during my EMBO leadership course, we were all encouraged to draft a manual for outlining values, expectations and other important instructions. Thus, I did what every normal person would do – look around and see how other people are doing. Therefore, this manual draws very heavily (and at times, plain copy-paste) from other brilliant scientists and leaders, specifically the Peelle Lab Manual (http://jpeelle.net/peellelab_manual.pdf), the Aly Lab Manual (https://github.com/alylab/labmanual), adapting their excellent frameworks for/into our specific research context.
 
-Lab management principles are largely universal - effective communication, clear expectations,
-and professional development strategies work across disciplines. Rather than reinventing the
-wheel, tested frameworks from successful labs save time in addition to leveraging collective
-wisdom from experienced lab leaders.
+Lab management principles are largely universal - effective communication, clear expectations, and professional development strategies work across disciplines. Rather than reinventing the wheel, tested frameworks from successful labs save time in addition to leveraging collective wisdom from experienced lab leaders.
 
 Now, as the lab is growing, I think it is time to bring the Manual to life.
 
@@ -50,244 +29,158 @@ Now, as the lab is growing, I think it is time to bring the Manual to life.
 
 ## Commitment to open and honest science
 
-The supreme value of The Bègue Lab is honesty - and that should be reflected in any and all our
-scientific practices.
+The supreme value of The Bègue Lab is honesty - and that should be reflected in any and all our scientific practices.
 
 We believe that transparency and reproducibility are at the heart of good science.
 
-We ask that all code be stored on the University server with approriate documentation and that every
-paper we publish be fully reproducible.
+We ask that all code be stored on the University server with approriate documentation and that every paper we publish be fully reproducible.
 
-By the time we submit a preprint, we aim to have all analyses, data, and code needed to reproduce
-our figures ready to share with the scientific community.
+By the time we submit a preprint, we aim to have all analyses, data, and code needed to reproduce our figures ready to share with the scientific community.
 
 
 ## Lab Expectations
 
-• **Push the boundaries of translational psychiatric, neuroimaging and brain stimulation research**
-**while striving for personal excellence.**
+- **Push the boundaries of translational psychiatric, neuroimaging and brain stimulation research while striving for personal excellence.**
 
-• **Recognize the human impact -** the work we do ultimately affects human lives, so we must meet
-that standard of responsibility. This is bigger than us. We have to approach our research with the
-understanding that behind every data point is a person seeking better mental health care, and
-our findings may one day influence how they are treated.
+- **Recognize the human impact -** the work we do ultimately affects human lives, so we must meet that standard of responsibility. This is bigger than us. We have to approach our research with the understanding that behind every data point is a person seeking better mental health care, and our findings may one day influence how they are treated.
 
-• **Produce work we are proud of both individually and as a group.**
+- **Produce work we are proud of both individually and as a group.**
 
-• **Maintain rigorous attention to detail -** double-check your work and be appropriately obsessive
-about accuracy.
+- **Maintain rigorous attention to detail -** double-check your work and be appropriately obsessive about accuracy.
 
-• **Handle errors constructively -** mistakes will inevitably occur; acknowledge them, learn from them,
-apologize and move forward. Don’t hold grudges. Don’t take it personally.
+- **Handle errors constructively -** mistakes will inevitably occur; acknowledge them, learn from them, apologize and move forward. Don’t hold grudges. Don’t take it personally.
 
-• **Be supportive -** we're all in this together.
+- **Be supportive -** we're all in this together.
 
-• **Balance independence with collaboration -** be self-reliant and pro-active when possible, but ask
-for help when necessary.
+- **Balance independence with collaboration -** be self-reliant and pro-active when possible, but ask for help when necessary.
 
-• **Communicate with integrity -** be transparent and honest, never lie, even when it's difficult to say
-the truth. The benefits for building trust are immense. Take the high road.
+- **Communicate with integrity -** be transparent and honest, never lie, even when it's difficult to say the truth. The benefits for building trust are immense. Take the high road.
 
-• **Share knowledge generously with the lab -** mentorship takes many forms and often involves
-looking out for those more junior.
+- **Share knowledge generously with the lab -** mentorship takes many forms and often involves looking out for those more junior.
 
-• **Develop technical proficiency where applicable -** continuously improve skills in statistical
-software, coding, research methods, and relevant technologies.
+- **Develop technical proficiency where applicable -** continuously improve skills in statistical software, coding, research methods, and relevant technologies.
 
-• **Practice patience -** robust science sometimes takes time, and that's simply how it goes.
+- **Practice patience -** robust science sometimes takes time, and that's simply how it goes.
 
-• **Advocate for your needs -** including personal and career goals.
+- **Advocate for your needs -** including personal and career goals.
 
-• **Respect individual differences -** honor each other's strengths, weaknesses, differences, and
-beliefs.
+- **Respect individual differences -** honor each other's strengths, weaknesses, differences, and beliefs.
 
-• **Maintain excellence while having fun -** enjoy the research process.
+- **Maintain excellence while having fun -** enjoy the research process.
 
-• **Show respect for others' time and work -** be reliable and show up, keep your promises, apologize
-when you fall short and do better next time.
+- **Show respect for others' time and work -** be reliable and show up, keep your promises, apologize when you fall short and do better next time.
 
 # The small picture
 
 ## Professional Behavior
-o **Attendance in the lab is mandatory -** Professional behavior requires, at minimum, showing
-up. Regular and consistent presence at the lab or designated work locations is a fundamental
-requirement.
+- **Attendance in the lab is mandatory -** Professional behavior requires, at minimum, showing up. Regular and consistent presence at the lab or designated work locations is a fundamental requirement.
 
-o **Reliability builds trust -** Consistent attendance and dependable presence are essential for
-successful research collaboration, individual growth, and maintaining fairness within the
-team.
+- **Reliability builds trust -** Consistent attendance and dependable presence are essential for successful research collaboration, individual growth, and maintaining fairness within the team.
 
-o **Punctuality matters -** Arrive on time for all scheduled meetings, experiments, and
-commitments. Respect others' time by honoring your commitments.
+- **Punctuality matters -** Arrive on time for all scheduled meetings, experiments, and commitments. Respect others' time by honoring your commitments.
 
-o **Productive dialogue encouraged -** Professional discussions about research, methodologies,
-and scientific developments contribute to a collaborative learning environment.
+- **Productive dialogue encouraged -** Professional discussions about research, methodologies, and scientific developments contribute to a collaborative learning environment.
 
-o **Respectful interactions -** Maintain courteous and professional communication with all team
-members, regardless of hierarchy or role.
+- **Respectful interactions -** Maintain courteous and professional communication with all team members, regardless of hierarchy or role.
 
 ### Communication and Workplace Culture
-**Professional communication :** We encourage open dialogue about research, methodologies, and
-scientific developments as these conversations contribute to our collaborative learning
-environment. We ask everyone to maintain courteous and professional communication with all
-team members, regardless of hierarchy or role.
+**Professional communication :** We encourage open dialogue about research, methodologies, and scientific developments as these conversations contribute to our collaborative learning environment. We ask everyone to maintain courteous and professional communication with all team members, regardless of hierarchy or role.
 
-**Creating a supportive environment :** While we welcome brief personal exchanges that help build
-collegial relationships, we ask that these don't interfere with work productivity. We encourage
-social conversations during appropriate times and locations rather than during focused work
-periods, and we ask everyone to maintain appropriate boundaries between personal and
-professional relationships.
+**Creating a supportive environment :** While we welcome brief personal exchanges that help build collegial relationships, we ask that these don't interfere with work productivity. We encourage social conversations during appropriate times and locations rather than during focused work periods, and we ask everyone to maintain appropriate boundaries between personal and professional relationships.
 
-**What we ask you to avoid :** To maintain our supportive research environment, please avoid
-discussing personal information about colleagues, spreading unverified information, or engaging
-in speculative conversations about others. We also need everyone to be mindful that
-conversations that breach patient confidentiality, reveal proprietary research information, or
-discuss sensitive lab matters with unauthorized individuals are strictly prohibited. Excessive
-personal conversations or loud discussions that disrupt others' concentration should also be kept
-to break times and common areas.
+**What we ask you to avoid :** To maintain our supportive research environment, please avoid discussing personal information about colleagues, spreading unverified information, or engaging in speculative conversations about others. We also need everyone to be mindful that conversations that breach patient confidentiality, reveal proprietary research information, or discuss sensitive lab matters with unauthorized individuals are strictly prohibited. Excessive personal conversations or loud discussions that disrupt others' concentration should also be kept to break times and common areas.
 
-**Resolving conflicts :** When work-related concerns arise, we encourage addressing them directly
-with the relevant person when appropriate. If direct resolution isn't possible, please involve
-supervision rather than other team members. We're here to help mediate and find solutions that
-work for everyone.
+**Resolving conflicts :** When work-related concerns arise, we encourage addressing them directly with the relevant person when appropriate. If direct resolution isn't possible, please involve supervision rather than other team members. We're here to help mediate and find solutions that work for everyone.
 
 ## Absence notifications: “To be or not to be… in the lab”
 
-All absences - whether planned or unexpected, and for any reason - must be communicated and
-recorded. Even if you may have communicated orally to Indrit, you can be assured that I will
-forget, the absences still need to be recorded according to the procedures outlined below.
+All absences - whether planned or unexpected, and for any reason - must be communicated and recorded. Even if you may have communicated orally to Indrit, you can be assured that I will forget, the absences still need to be recorded according to the procedures outlined below.
 
 _Planned Absences_
 
-Please refer to our Working Hours and Time Off sections for guidance on requesting time off in
-advance. We require advance notice to help us plan effectively, and approval should be obtained
-before finalizing personal or professional plans that require absence.
+Please refer to our Working Hours and Time Off sections for guidance on requesting time off in advance. We require advance notice to help us plan effectively, and approval should be obtained before finalizing personal or professional plans that require absence.
 
 _Unexpected Absences or Delays_
 
-We understand that life happens - illness, emergencies, and transit issues are part of life. When
-unexpected absences occur:
+We understand that life happens - illness, emergencies, and transit issues are part of life. When unexpected absences occur:
 
-• Contact Indrit as soon as you're able - the sooner the better for planning purposes
+- Contact Indrit as soon as you're able - the sooner the better for planning purposes
 
-• Inform relevant team members via Basecamp so everyone stays informed
+- Inform relevant team members via Basecamp so everyone stays informed
 
-• Record the absence in the Basecamp Schedule for our records
+- Record the absence in the Basecamp Schedule for our records
 
-**Health-related absences :** If you're unwell, please focus on getting better first. We don't expect
-immediate communication when you're truly unable, but please let us know as soon as your
-condition allows. For health-related absences longer than three days, we'll need a medical
-certificate as per university policy.
+**Health-related absences :** If you're unwell, please focus on getting better first. We don't expect immediate communication when you're truly unable, but please let us know as soon as your condition allows. For health-related absences longer than three days, we'll need a medical certificate as per university policy.
 
-**Accountability :** While we understand that occasional absences are normal, ongoing patterns of
-undeclared or unrecorded absences will need to be addressed through our departmental
-procedures. If recurring absence patterns develop, we may need documentation (including
-medical certification) starting from the first day of any new absence to help us understand and
-support your needs. Please be mindful that you are in charge of declaring, recording, or justifying
-absences – if you repeatedly fail to this, this will trigger escalation procedures, that may include
-discussion with Indrit, with the hierarchy in the department of psychiatry and in the faculty of
-medicine.
+**Accountability :** While we understand that occasional absences are normal, ongoing patterns of undeclared or unrecorded absences will need to be addressed through our departmental procedures. If recurring absence patterns develop, we may need documentation (including medical certification) starting from the first day of any new absence to help us understand and support your needs. Please be mindful that you are in charge of declaring, recording, or justifying absences – if you repeatedly fail to this, this will trigger escalation procedures, that may include discussion with Indrit, with the hierarchy in the department of psychiatry and in the faculty of medicine.
 
 _Public holidays_
 
-You're not expected to work during public holidays - these are important times for rest and
-personal life. For paid employees (postdocs and research assistants without thesis) at part time,
-public holiday entitlement is calculated proportionally based on your employment percentage.
+You're not expected to work during public holidays - these are important times for rest and personal life. For paid employees (postdocs and research assistants without thesis) at part time, public holiday entitlement is calculated proportionally based on your employment percentage.
 
-For example: 80% employment means you're entitled to 80% of annual public holidays, 25%
-employment means 25% of annual public holidays. If you work at 50%, and there are 10 public
-holidays, you only get 5.
+For example: 80% employment means you're entitled to 80% of annual public holidays, 25% employment means 25% of annual public holidays. If you work at 50%, and there are 10 public holidays, you only get 5.
 
-Please document your chosen holidays in Basecamp and communicate them to the team so we
-can plan accordingly.
+Please document your chosen holidays in Basecamp and communicate them to the team so we can plan accordingly.
 
 _Workspace etiquette_
 
-Our lab is a shared space, and we appreciate everyone's thoughtfulness in making it comfortable
-for all:
+Our lab is a shared space, and we appreciate everyone's thoughtfulness in making it comfortable for all:
 
-• **Health first -** Please don't come to work if you're sick. Keeping everyone healthy benefits
-us all. If you're unwell, update Basecamp and notify Indrit.
+- **Health first -** Please don't come to work if you're sick. Keeping everyone healthy benefits us all. If you're unwell, update Basecamp and notify Indrit.
 
-• **Dress comfortably -** Our lab environment is pretty laid back (but please avoid coming in
-beach gear 😉), though we do ask for professional attire (i.e. simple smart casual) when
-interacting with participants or presenting work in conferences.
+- **Dress comfortably -** Our lab environment is pretty laid back (but please avoid coming in beach gear 😉), though we do ask for professional attire (i.e. simple smart casual) when interacting with participants or presenting work in conferences.
 
-• **Space coordination -** Please book your workspace and notify Indrit if you have concerns,
-issues, or need additional space.
+- **Space coordination -** Please book your workspace and notify Indrit if you have concerns, issues, or need additional space.
 
-• **Shared responsibility -** Keep your workspace clean and organized, leave shared
-computers ready for the next user, and store personal items in designated areas.
+- **Shared responsibility -** Keep your workspace clean and organized, leave shared computers ready for the next user, and store personal items in designated areas.
 
 ## Working hours
 
-We recognize that peak productivity happens at different times for different people. However,
-we also value collaboration, team coordination, and professional reliability.
+We recognize that peak productivity happens at different times for different people. However, we also value collaboration, team coordination, and professional reliability.
 
 _Standard working week_
 
-o **Paid employees** (research assistants without thesis, postdocs, maitre assistants etc. you get
-the idea): 40 hours/week following Canton of Geneva standards.
+- **Paid employees** (research assistants without thesis, postdocs, maitre assistants etc. you get the idea): 40 hours/week following Canton of Geneva standards.
 
-> **This is:** 08h30–17h00 or 09h00–17h30 with 30-minute lunch break, pro-rated
-according to your contract percentage.
+> **This is:** 08h30–17h00 or 09h00–17h30 with 30-minute lunch break, pro-rated according to your contract percentage.
 
-o **Graduate students:** We expect daily presence in the lab, with most time dedicated to
-research and some time for coursework and independent learning.
+- **Graduate students:** We expect daily presence in the lab, with most time dedicated to research and some time for coursework and independent learning.
 
 
 ## Core hours: 10:00 AM – 16h00 PM, Monday to Friday
 
-**We expect everyone to be in the lab during core hours.** These are our collaborative hours when
-everyone is expected to be available for meetings, spontaneous discussions, and teamwork. The
-core hours are proportional to each person's role, responsibilities and percentage of contract,
-and is particularly reinforced for paid employees, as per prior agreement with Indrit.
+**We expect everyone to be in the lab during core hours.** These are our collaborative hours when everyone is expected to be available for meetings, spontaneous discussions, and teamwork. The core hours are proportional to each person's role, responsibilities and percentage of contract, and is particularly reinforced for paid employees, as per prior agreement with Indrit.
 
 We understand you may sometimes need focused, uninterrupted work time during these hours -this is perfectly acceptable and encouraged for productivity. Just let your colleagues know when you need deep work time, while balancing this with collaborative availability as this should not become the default for the majority of core hours.
 
-**Why core hours matter:** The expectation to be around in the lab during core hours means that
-people may depend on you even if they haven't told you explicitly. Thus, the expectation in the
-Bègue lab is that lab members should assume others might need them during these designated
-times, even without explicit notification of that dependency. By being present during core hours,
-you're contributing to the collaborative spirit that makes our research possible.
+**Why core hours matter:** The expectation to be around in the lab during core hours means that people may depend on you even if they haven't told you explicitly. Thus, the expectation in the Bègue lab is that lab members should assume others might need them during these designated times, even without explicit notification of that dependency. By being present during core hours, you're contributing to the collaborative spirit that makes our research possible.
 
-**Flexibility within core hours:** If you need to be away during core hours, please email Indrit in
-advance and record it in Basecamp's "Notification of absences" section. This helps everyone stay
-informed and plan accordingly. This applies even if you've already spoken with Indrit directly.
-However, I will note that, consistent absence during core hours without prior arrangement is
+**Flexibility within core hours:** If you need to be away during core hours, please email Indrit in advance and record it in Basecamp's "Notification of absences" section. This helps everyone stay informed and plan accordingly. This applies even if you've already spoken with Indrit directly. However, I will note that, consistent absence during core hours without prior arrangement is
 unprofessional.
 
 ## Flexible schedule
 
-Beyond core hours, you're welcome to work early mornings, evenings, or weekends as suits your
-productivity and life circumstances. Remote work is possible for computational tasks but should
-remain the exception rather than the rule. International collaborations may occasionally require
-meetings outside normal hours.
+Beyond core hours, you're welcome to work early mornings, evenings, or weekends as suits your productivity and life circumstances. Remote work is possible for computational tasks but should remain the exception rather than the rule. International collaborations may occasionally require meetings outside normal hours.
 
-In the Bègue lab, flexible working conditions **are earned through demonstrated reliability and**
-**consistent adherence** to core expectations, described in this manual.
+In the Bègue lab, flexible working conditions **are earned through demonstrated reliability and consistent adherence** to core expectations, described in this manual.
 
 ## Holidays and time off requests
 
-To help us plan effectively and ensure smooth lab operations, we ask that all holiday-related time
-off follow our advance notice policy:
+To help us plan effectively and ensure smooth lab operations, we ask that all holiday-related time off follow our advance notice policy:
 
 - Single-day absences (personal days, long weekends): At least 2 weeks advance notice
 - Multi-day absences (vacations, conferences, extended leave): At least 4 weeks
 advance notice.
 
-This applies especially around public holidays and common vacation periods (e.g., July–August,
-December), when scheduling pressure is higher. For complex projects (i.e. randomized clinical
-trials), coordination for vacation may be required as long as 3 months in advance.
+This applies especially around public holidays and common vacation periods (e.g., July–August, December), when scheduling pressure is higher. For complex projects (i.e. randomized clinical trials), coordination for vacation may be required as long as 3 months in advance.
 
-Before submitting a request, please discuss with your team collaborators and direct supervisors
-to clarify:
+Before submitting a request, please discuss with your team collaborators and direct supervisors to clarify:
 
-• Whether your absence affects any deliverables or deadlines
+- Whether your absence affects any deliverables or deadlines
 
-• Who will cover ongoing responsibilities during your absence
+- Who will cover ongoing responsibilities during your absence
 
-• What needs to be handed off, paused, or delegated
+- What needs to be handed off, paused, or delegated
 
 Once you've coordinated with your team, please send an email to Indrit with:
 
@@ -350,17 +243,17 @@ _Weekly progress reporting_
 We've found that weekly progress updates help everyone stay connected and provide valuable
 reflection time for you:
 
-o You are expected to post a weekly progress update using the "Message" tool within your
+- You are expected to post a weekly progress update using the "Message" tool within your
 project - this helps you reflect on your work and allows asynchronous progress tracking
 
-o Set a recurring To-Do as a helpful reminder and notify Indrit when the update is posted
+- Set a recurring To-Do as a helpful reminder and notify Indrit when the update is posted
 
-o Present your results in document file (i.e. powerpoint), updated weekly and stored in the
+- Present your results in document file (i.e. powerpoint), updated weekly and stored in the
 Basecamp "Docs & Files" section of your project
 
-o Use clear file naming (e.g., Progress_[YourName]_YYYYMMDD.pptx)
+- Use clear file naming (e.g., Progress_[YourName]_YYYYMMDD.pptx)
 
-o Use versioning to preserve history and track your development over time
+- Use versioning to preserve history and track your development over time
 
 _Goal setting and task management_
 
@@ -381,14 +274,14 @@ _One-on-One meeting preparation_
 
 To make our meetings as productive as possible:
 
-o Prepare an agenda or reason for each scheduled one-on-one
+- Prepare an agenda or reason for each scheduled one-on-one
 
-o Post it at least 1 hour in advance, ideally outlining: what worked, what didn't, what's next
+- Post it at least 1 hour in advance, ideally outlining: what worked, what didn't, what's next
 
-o Prepare slides that you update as your project advances. Results should be dated and
+- Prepare slides that you update as your project advances. Results should be dated and
 versioned.
 
-o Tag Indrit in the post. If you need to revise it later, please clearly indicate the update (e.g.,
+- Tag Indrit in the post. If you need to revise it later, please clearly indicate the update (e.g.,
 version label or timestamp)
 
 _Availability and communication windows_
@@ -396,18 +289,17 @@ _Availability and communication windows_
 We expect everyone to be reachable via Basecamp during working hours (~9 AM–5 PM, Mon–
 Fri). Here are our response expectations:
 
-o During work hours: respond to posts or messages requiring your input the same day.
+- During work hours: respond to posts or messages requiring your input the same day.
 
-o If contacted on a holiday or your day off: respond the next working day.
+- If contacted on a holiday or your day off: respond the next working day.
 
-o Messages sent outside of work hours (evenings/weekends): no reply expected until the
+- Messages sent outside of work hours (evenings/weekends): no reply expected until the
 next work day.
 
 _Notification management_
 
 You're encouraged to disable Basecamp notifications during evenings and weekends to maintain
 healthy work-life balance. 
-
 
 **Please note:**
 
@@ -473,9 +365,9 @@ With time, I have realized that I prefer information presented to me in a certai
 
 Metaphorically my door is always open, but sometimes it's physically closed:
 
-o **If we have a meeting scheduled**, please knock! I should be available.
+- **If we have a meeting scheduled**, please knock! I should be available.
 
-o **If we don't have a meeting scheduled**, a closed door generally means I'm writing or in focused work mode. Unless it's urgent, please send a message or try another time
+- **If we don't have a meeting scheduled**, a closed door generally means I'm writing or in focused work mode. Unless it's urgent, please send a message or try another time
 
 ## Feedback & Mentorship
 
@@ -802,3 +694,111 @@ All publications from the Bègue lab must include acknowledgments for:
 - Platforms in which the data was acquired (for example: https://mri.fcbg.ch/wpcontent/uploads/2025/01/F2adm_241206_MRI_Use_Policy_And_Agreement_RMA.pdf)
 
 - Funding bodies
+
+
+# Code of Conduct
+
+**Essential principles**
+
+The Bègue Lab is committed to providing a harassment-free, inclusive environment for everyone, regardless of gender, gender identity, sexual orientation, race, ethnicity, nationality, religion, age, disability, or any other personal characteristic. All lab members must abide by University of Geneva policies on discrimination, harassment, and professional conduct. You are responsible for reviewing these policies. If any faculty member becomes aware of harassment or discrimination involving students or employees, they must report it to appropriate university authorities.
+
+**We do not tolerate:**
+
+- Harassment, discrimination, or intimidation in any form
+- Unwelcome sexual attention or inappropriate physical contact
+- Deliberate intimidation or stalking
+- Disruptive behavior during presentations or meetings
+- Unprofessional communication or interactions
+
+**We actively promote:**
+
+- Respectful communication and constructive disagreement
+- Inclusive practices in all lab activities
+- Support for diverse perspectives and approaches
+- Professional development opportunities for all members
+- A culture of psychological safety where people feel comfortable taking intellectual risks
+
+**Scientific practices and scientific integrity**
+
+You have a responsibility to uphold the highest standards of scientific accuracy and integrity. This means:
+
+- Never fabricating, falsifying, or plagiarizing
+- Reporting results honestly, even when unexpected
+- Prioritizing accuracy over speed
+- Double-checking your work frequently
+- Asking for help when unsure
+
+**Open, accurate, and reproducible science**
+
+We are committed to transparent research practices:
+
+- Document everything clearly
+- Share data and code when appropriate after consultation with the PI
+- Pre-register studies when possible
+- Welcome replication of our work
+
+**Our commitment to excellence**
+
+These principles guide everything we do in the lab. We believe that maintaining the highest ethical and scientific standards not only produces better research but also creates an environment where everyone can thrive and contribute their best work. When we uphold these values, we honor the trust that patients, funding agencies, and the broader scientific community place in our research.
+
+**Support and resources**
+
+If you ever have questions about ethical issues, scientific integrity, or need support regarding harassment or discrimination, please don't hesitate to reach out. We're here to help you navigate any challenges while maintaining our commitment to excellence and inclusion. Remember that creating a positive lab culture is everyone's responsibility, and we're all committed to supporting each other in upholding these important standards.
+
+
+# Offboarding
+
+When leaving the lab, we want to ensure a smooth transition for both you and the ongoing research projects. Please work through this checklist with Indrit, who can answer any questions you may have about the departure process.
+
+## Research and documentation
+
+_Code and Data Management_
+
+- Transfer all code repositories to the lab server if they were developed privately
+- Lab notebooks stay with the lab - ensure you have clear documentation of your work in a notebook or on Basecamp
+- Create a "final Basecamp post" that documents clearly: (1) state of the project, (2) results, (3) log of all code repos and data on the project. This should allow any lab member to quickly pick up the project
+- Ensure data is backed up and held at the lab (we need to hold raw data for 5 years, even for published papers). Please get a hard drive from the lab and ensure data is backed up on 2 sites (server/hard drive)
+- Provide a list of papers you plan to wrap up (but hopefully all are done!)
+
+_Digital access and communication_
+
+- You will be removed from sub-projects/camps, but will remain in the #Lab Alumni Channel to always reach out on Basecamp - don't be shy about staying in touch!
+- Be prepared that university resources will terminate within a month, and this is generally not extendable
+
+_University and lab resources_
+
+- Return hardware (computers, monitors, etc) to Indrit. In many cases the laptop can be purchased from the lab, but please check with Indrit first
+- Plan your remaining holidays before contract end-date (in agreement with Indrit)
+
+_Staying connected_
+
+Remember, leaving the lab doesn't mean leaving our scientific community. We encourage you to stay in touch, share your future successes, and continue collaborating when opportunities arise. You'll always be part of the lab family!
+
+
+# Final notes
+
+This manual represents our shared commitment to excellent science and a supportive lab environment. It will evolve as our lab grows and changes. Your feedback, questions, and suggestions are always welcome.
+
+Being part of this community is both a privilege and a responsibility. We're here to support each other in doing work that matters and growing as scientists and individuals.
+
+Welcome to the team, and here's to the great science we'll do together!
+
+
+
+-----------
+
+
+_Last updated: 29.06.2025_
+
+_Version: 1.0_
+
+Contact Information:
+
+**Indrit Bègue**
+
+**Faculty of Medicine**
+
+**University of Geneva**
+
+_This manual is licensed under Creative Commons Attribution-NonCommercial 4.0 International License._
+_For other PIs: feel free to adapt it for your own lab with appropriate attribution._
