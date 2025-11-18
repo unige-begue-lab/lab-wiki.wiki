@@ -26,6 +26,38 @@ When you create a repository on GitHub or wanna use the pre-existing repository,
 <img width="735" height="406" alt="Screenshot 2025-11-18 at 11 34 53" src="https://github.com/user-attachments/assets/68158150-ecdf-46a9-9de6-42847729acc9" />
 
 ### Branches of Github
+Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository.
+
+You always create a branch from an existing branch. Typically, you might create a new branch from the default branch of your repository. You can then work on this new branch in isolation from changes that other people are making to the repository. A branch you create to build a feature is commonly referred to as a feature branch or topic branch. For more information, see [Creating and deleting branches within your repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository).
+
+You can also use a branch to publish a GitHub Pages site. For more information, see [What is GitHub Pages?](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages).
+
+You must have write access to a repository to create a branch, open a pull request, or delete and restore branches in a pull request. For more information, see [Access permissions on GitHub](https://docs.github.com/en/get-started/learning-about-github/access-permissions-on-github).
+
+To create a new branch from your terminal:
+
+```
+git checkout -b feature/NEW_FEATURE_NAME_YOU_ARE_WORKING_ON 
+```
+
+To switch between two branches from your terminal:
+First check which branches are available in your local machine:
+```
+git branch  
+```
+The branch name which has * on it is your current branch. Now, checkout to new branch using following command:
+```
+git checkout NAME_OF_BRANCH_YOU_WANNA_CHECKOUT_TO
+```
+Use following command to verify if you have successfully changed the branch name:
+```
+git status
+```
+If this command mentions the name of the branch you wanna checkout, bravo, you have successfully changed a git branch in your local machine.
+
+
+
+
 
 ### Git status
 
