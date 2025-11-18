@@ -111,7 +111,7 @@ git pull
 **Author's note**
 - 💡 _If you plan to use ssh instead of http, please be extra careful! DO NOT share your private ssh key to GitHub!_
 - 💡 _This space belongs to all lab members — please keep it clean, collaborative, and welcoming!_
-- 💡 _At first, GitHub might feel a lot! But trust me, once you learn your way through it, there is no turning back! I promise :)_
+- 💡 _At first, GitHub might feel a lot! But trust me, once you learn it, there is no turning back! I promise :)_
 
 # TMS 
 
