@@ -5,22 +5,25 @@ If you are new to our lab or to any of the tools referenced in this document, th
 # GitHub
 
 ## GitHub access
-Please ensure that you have a GitHub account registered with your UNIGE email address (alternatively, you may add your UNIGE email address to an existing GitHub account). Once your GitHub account is properly configured, share your GitHub username and request access to the lab’s GitHub organization by contacting rupal.saxena@unige.ch or indrit.begue@unige.ch
+Please ensure that you have a GitHub account registered with your UNIGE email address (alternatively, you may add your UNIGE email address to an existing GitHub account). Once your GitHub account is properly configured, share your GitHub username and request access to the lab’s GitHub organization by contacting rupal.saxena@unige.ch or indrit.begue@unige.ch. Once you have the access, you should see all the lab repositories on [link](https://github.com/unige-begue-lab).
 
 ## Why we use GitHub
-Our lab use GitHub because it provides a centralized, version-controlled platform for managing code and collaborative projects. It enables seamless teamwork, transparency, and reproducibility across research activities. GitHub also ensures secure backup, easier sharing, and long-term maintenance of software, data, and documentation. Therefore, it is extremely important to use GitHub in our lab.
+Our lab use GitHub as it provides a centralized, version-controlled platform for managing code and collaborative projects. It enables seamless teamwork, transparency, and reproducibility across research activities. GitHub also ensures secure backup, easier sharing, and long-term maintenance of codebases and documentation.
 
-## Online tutorial of GitHub
-If you are not familiar with GitHub, please refer to the following tutorial to ensure that you become comfortable using the platform: [click here](https://www.w3schools.com/git/default.asp?remote=github)
-
-## Step by Step guide of GitHub
-Following are most important todos of GitHub. For more advanced cases, please refer to the tutorial mentioned above.
+## New to GitHub?
+If you are not familiar with GitHub, please refer to the following tutorial to ensure that you become comfortable using the platform: [click here](https://www.w3schools.com/git/default.asp?remote=github). Following are most important todos of GitHub:
 
 ### Creating a new repository
 
 ### Become collaborator in already existing repository
+If you are part of unige-begue-lab organization on GitHub, you should already see all the repositories of all lab members. Incase, you don't please contact rupal.saxena@unige.ch or indrit.begue@unige.ch.
 
 ### Clone a repository
+When you create a repository on GitHub or wanna use the pre-existing repository, it exists as a remote repository. You can clone your repository to create a local copy on your computer and sync between the two locations.
+
+<img width="558" height="778" alt="Screenshot 2025-11-18 at 11 34 39" src="https://github.com/user-attachments/assets/3e6b75b8-9c5a-4d81-bae0-d652599c5860" />
+
+<img width="735" height="406" alt="Screenshot 2025-11-18 at 11 34 53" src="https://github.com/user-attachments/assets/68158150-ecdf-46a9-9de6-42847729acc9" />
 
 ### Branches of Github
 
