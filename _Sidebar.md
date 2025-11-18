@@ -13,6 +13,6 @@
 * [Offboarding](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#offboarding)
 * [Final Notes](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual#final-notes)
 
-**How-Tos
+**How-Tos**
 
 * [GitHub](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos)
