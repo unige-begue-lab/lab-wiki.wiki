@@ -29,6 +29,9 @@ When you create a repository on GitHub or wanna use the pre-existing repository,
 
 <img width="735" height="406" alt="Screenshot 2025-11-18 at 11 34 53" src="https://github.com/user-attachments/assets/68158150-ecdf-46a9-9de6-42847729acc9" />
 
+### Git status
+_git status_ is the most important command in entire GitHub. This command should be your friend. This command help you track down what's going on in your local GitHub repository. When you run this command, and you are not sure what's happening, just copy the output of this command to google and try to understand what is happening!
+
 ### Branches of Github
 Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository.
 
@@ -49,18 +52,15 @@ First check which branches are available in your local machine:
 ```
 git branch  
 ```
-The branch name which has * on it is your current branch. Now, checkout to new branch using following command:
+The branch name which has * on it, is your current branch. Checkout to new branch using following command:
 ```
 git checkout NAME_OF_BRANCH_YOU_WANNA_CHECKOUT_TO
 ```
-Use following command to verify if you have successfully changed the branch name:
+Use following command to verify if you have successfully checked out to desired branch:
 ```
 git status
 ```
 If this command mentions the name of the branch you wanna checkout, bravo, you have successfully changed a git branch in your local machine. If you are facing any issue, please pay close attention to git status! Maybe you have some uncommitted changes which is stopping you from changing the branch.
-
-### Git status
-_git status_ is the most important command in entire GitHub. This command should be your friend. This command help you track down what's going on in your local GitHub repository. When you run this command, and you are not sure what's happening, just copy the output of this command to google and try to understand what is happening!
 
 ### Git add, commit, push
 Let's assume you have new file of code which you wanna add to remote GitHub repository. Follow the following procedure:
