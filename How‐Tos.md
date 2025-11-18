@@ -92,10 +92,7 @@ git pull
 
 **Dos:**
 
-* Use clear naming conventions
--  Branches: feature/<short-description>, bugfix/<short-description>
-- Commits: start with a verb, e.g. Add data loader for MRI scans
-- Repos: lowercase-with-hyphens (data-preprocessing, model-training)
+* Use clear naming conventions. Branches: feature/<short-description>, bugfix/<short-description>. Commits: start with a verb, e.g. Add data loader for MRI scans. Repos: lowercase-with-hyphens (data-preprocessing, model-training).
 * Work with branches and Pull Requests instead of pushing directly to main.
 * Write useful commit messages (what + why, not just “update”).
 * Use Issues & Discussions for tracking tasks and sharing ideas.
@@ -105,8 +102,7 @@ git pull
 
 **Don'ts**
 
-* Never push large datasets, binaries, or raw experiment outputs directly into repos.
--- Store them in approved data storage (e.g., lab server, shared drive, Zenodo).
+* Never push large datasets, binaries, or raw experiment outputs directly into repos. Store them in approved data storage (e.g., lab server, shared drive, Zenodo).
 * Don’t commit API keys, passwords, or secrets — use environment variables and .env files (never committed).
 * Don’t rewrite main history (no git push --force on protected branches).
 * Don’t leave long-lived feature branches unmerged without updates.
