@@ -80,11 +80,37 @@ git push
 ```
 Make sure to check the pushed changes in your remote repository for verification.
 
-### Git pull
+_Side Note: You can add multiple files at the same time, then commit all of them together, and push them together._ 
 
-### Git merge, rebase
+### Git pull
+There might be situations when your remote repository is ahead of your local repository. Always make sure, that your local repository is up to date with remote repository. To do so, please use the following command:
+```
+git pull
+```
 
 ### Dos and Don'ts
+
+**Dos:**
+
+* Use clear naming conventions
+** Branches: feature/<short-description>, bugfix/<short-description>
+** Commits: start with a verb, e.g. Add data loader for MRI scans
+** Repos: lowercase-with-hyphens (data-preprocessing, model-training)
+* Work with branches and Pull Requests instead of pushing directly to main.
+* Write useful commit messages (what + why, not just “update”).
+* Use Issues & Discussions for tracking tasks and sharing ideas.
+* Document your code (README, comments, usage examples).
+* Use .gitignore for temporary files, data files, build outputs, and credentials.
+* Ask for code reviews from teammates before merging.
+
+**Don'ts**
+
+* Never push large datasets, binaries, or raw experiment outputs directly into repos.
+** Store them in approved data storage (e.g., lab server, shared drive, Zenodo).
+* Don’t commit API keys, passwords, or secrets — use environment variables and .env files (never committed).
+* Don’t rewrite main history (no git push --force on protected branches).
+* Don’t leave long-lived feature branches unmerged without updates.
+* Don’t ignore open Issues/PRs — keep the backlog tidy.
 
 # TMS 
 
