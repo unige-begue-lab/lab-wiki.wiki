@@ -10,7 +10,7 @@ Indrit created a Lab Manual for newly join lab members to start with. Please ref
 You will receive details of your username, email id, and temporary password of outlook on the email id you already provided. If not received it, please contact IT support.
 
 ## Laptop
-On the first day of work, you are assigned a laptop (most likely a macbook). If the laptop is already used by someone in past, then directly use your unige username and password to log in. If a laptop is new, most likely you need to contact IT support.
+On the first day of work, you are assigned a laptop (most likely a macbook). If laptop is already used by someone in past, then directly use your unige username and password to log in. If a laptop is new, most likely you need to contact IT support.
 
 ## Basecamp
 We use Basecamp for everything in our lab! To make announcements, for conversations, to post lab reports, etc. Indrit will invite you to join lab's basecamp.
@@ -22,7 +22,8 @@ To get a badge of Campus Biotech, please send a passport size photograph by emai
 
 ## High Performance Computing (HPC) access
 
-## Github
+## GitHub
+To request GitHub, please send an email to rupal.saxena@unige.ch or indrit.begue@unige.ch. For more details on GitHub, please refer to lab How-Tos [GitHub](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#github).
 
 ## H4 Building access
 
