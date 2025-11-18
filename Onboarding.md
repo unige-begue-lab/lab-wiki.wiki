@@ -7,10 +7,10 @@ When you arrive to work on day 1 at your new workplace here at Campus Biotech, y
 Indrit created a Lab Manual for newly join lab members to start with. Please refer to the Lab Manual [here](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual).
 
 ## University outlook
-You will receive details of your username, email id, and temporary password of outlook on the email id you already provided to Unige. If you have not received it, please contact IT department.
+You will receive details of your username, email id, and temporary password of outlook on the email id you already provided. If not received it, please contact IT support.
 
 ## Laptop
-On the first day of your work, you are assigned a laptop. If the laptop is already used by someone in past, then directly use your unige username and password to log in. If a laptop is new, most likely you need to contact IT department.
+On the first day of work, you are assigned a laptop (most likely a macbook). If the laptop is already used by someone in past, then directly use your unige username and password to log in. If a laptop is new, most likely you need to contact IT support.
 
 ## Basecamp
 We use Basecamp for everything in our lab! To make announcements, for conversations, to post lab reports, etc. Indrit will invite you to join lab's basecamp.
