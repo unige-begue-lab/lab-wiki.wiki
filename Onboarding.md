@@ -16,7 +16,7 @@ On the first day of work, you are assigned a laptop (most likely a macbook). If 
 We use Basecamp for everything in our lab! To make announcements, for conversations, to post lab reports, etc. Indrit will invite you to join lab's basecamp.
 
 ## Campus Biotech Badge
-To get a badge of Campus Biotech, please send a passport size photograph by email to [Mrs. Sarita Goutorbe](https://www.unige.ch/medecine/psyat/en/research-groups/christoph-nissen/membres-du-groupe/sarita-goutorbe).
+To get a badge of Campus Biotech, please send a passport size photograph by email to [Mrs. Sarita Goutorbe](https://www.unige.ch/medecine/psyat/en/research-groups/christoph-nissen/membres-du-groupe/sarita-goutorbe). You will receive the email when your badge is ready. You can collect it from Campus Biotech Reception! They ask you to watch safety training videos and take a quick test! When you pass it, you will get your campus biotech badge. 
 
 ## Database access
 
