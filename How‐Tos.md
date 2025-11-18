@@ -16,6 +16,7 @@ If you are not familiar with GitHub, please refer to the following tutorial to e
 ### Creating a new repository
 To create a new repository, click on _New repository_ [here](https://github.com/orgs/unige-begue-lab/repositories). Shown below is an example:
 <img width="598" height="609" alt="Screenshot 2025-11-18 at 12 13 57" src="https://github.com/user-attachments/assets/20fc799e-db71-4344-8a5d-4fab58e29be1" />
+
 On filling up the fields as shown in example above, click on _Create repository_. 
 
 ### Become collaborator in already existing repository
