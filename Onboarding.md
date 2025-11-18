@@ -25,7 +25,7 @@ To request GitHub, please send an email to rupal.saxena@unige.ch or indrit.begue
 We use nasac database to store our data. Please request access using [Digital Workspace](https://unige-dwp.onbmc.com/dwp/app/#/page/5wyysful) of Unige.
 
 ## High Performance Computing (HPC) access (if necessary)
-We utilize HPC provided by Unige to run computationally heavy algorithms. Please request access of HPC using [Digital Workspace](https://unige-dwp.onbmc.com/dwp/app/#/page/5wyysful) of Unige.
+We utilize HPC provided by Unige to run computationally heavy algorithms. Please request access of HPC using [Digital Workspace](https://unige-dwp.onbmc.com/dwp/app/#/page/5wyysful) of Unige. Please refer to official documentation of HPCs available at Unige [here](https://doc.eresearch.unige.ch/hpc/start).
 
 ## H4 Building access (if necessary)
 Please email Virginie Sterpenich: virginie.sterpenich@fcbg.ch  to get access of H4 building. 
