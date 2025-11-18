@@ -15,4 +15,4 @@
 
 **How-Tos**
 
-* [GitHub](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos)
+* [GitHub](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#github)
