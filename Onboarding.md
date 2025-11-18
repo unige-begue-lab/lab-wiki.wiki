@@ -1,7 +1,7 @@
 Welcome to Neuroimaging and Translational Psychiatry Lab, University of Geneva! We're thrilled to have you join our research community. Our lab is dedicated to advancing our understanding of brain and mental health through rigorous scientific inquiry, and we're committed to creating an environment where everyone can thrive, learn, and contribute meaningfully to psychiatry and translational medicine.
 
-## Before arriving to work at Campus Biotech!
-When you arrive to work on day 1 at your new workplace here at Campus Biotech, you will require a visitor's badge to enter the premises. So once you arrive Campus Biotech, go straight to the reception to collect your visitor badge from reception. This visitor badge is temporary for a few days until you have your permanent badge! Once you have your permanent badge, you will have to return this one!
+## On arriving at Campus Biotech!
+When you arrive Campus Biotech on day 1, you will need a visitor's badge to enter the premises. So once you arrive, please collect your visitor's badge from Reception. This badge is temporary until you have your permanent badge!
 
 ## The Lab Manual
 Indrit created a Lab Manual for newly join lab members to start with. Please refer to the Lab Manual [here](https://github.com/unige-begue-lab/lab-wiki/wiki/Lab-Manual).
@@ -10,7 +10,7 @@ Indrit created a Lab Manual for newly join lab members to start with. Please ref
 You will receive details of your username, email id, and temporary password of outlook on the email id you already provided. If not received it, please contact IT support.
 
 ## Laptop
-On the first day of work, you are assigned a laptop (most likely a macbook). If laptop is already used by someone in past, then directly use your unige username and password to log in. If a laptop is new, most likely you need to contact IT support.
+On the first day of work, you will be assigned a laptop. If it's already used in past, then directly enter your unige username and password to log in. If it's new, most likely you need to contact IT support.
 
 ## Basecamp
 We use Basecamp for everything in our lab! To make announcements, for conversations, to post lab reports, etc. Indrit will invite you to join lab's basecamp.
