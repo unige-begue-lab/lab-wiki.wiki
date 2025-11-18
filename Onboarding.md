@@ -31,5 +31,5 @@ We utilize HPC provided by Unige to run computationally heavy algorithms. Please
 Please email Virginie Sterpenich: virginie.sterpenich@fcbg.ch  to get access of H4 building. 
 
 ## Fcbg HUG Begue server (if necessary)
-Please email the help desk of campus biotech: mailto:helpdesk@fcbg.ch 
+Please email the help desk of campus biotech: helpdesk@fcbg.ch 
 
