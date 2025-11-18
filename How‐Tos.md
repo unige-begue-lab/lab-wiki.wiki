@@ -106,7 +106,7 @@ git pull
 **Don'ts**
 
 * Never push large datasets, binaries, or raw experiment outputs directly into repos.
-- Store them in approved data storage (e.g., lab server, shared drive, Zenodo).
+-- Store them in approved data storage (e.g., lab server, shared drive, Zenodo).
 * Don’t commit API keys, passwords, or secrets — use environment variables and .env files (never committed).
 * Don’t rewrite main history (no git push --force on protected branches).
 * Don’t leave long-lived feature branches unmerged without updates.
