@@ -40,6 +40,7 @@ git checkout -b feature/NEW_FEATURE_NAME_YOU_ARE_WORKING_ON
 ```
 
 **To switch between two branches from your terminal:**
+
 First check which branches are available in your local machine:
 ```
 git branch  
@@ -57,7 +58,29 @@ If this command mentions the name of the branch you wanna checkout, bravo, you h
 ### Git status
 _git status_ is the most important command in entire GitHub. This command should be your friend. This command help you track down what's going on in your local GitHub repository. When you run this command, and you are not sure what's happening, just copy the output of this command to google and try to understand what is happening!
 
-### Git pull, add, commit, push
+### Git add, commit, push
+Let's assume you have new file of code which you wanna add to remote GitHub repository. Follow the following procedure:
+
+First check the status of your repository:
+```
+git status
+```
+Github tracks every file, which means, if you have this new file in your local github setup, you should see it in the output of _git status_ command.
+```
+git add FILEPATH_AS_SHOWN_IN_GIT_STATUS
+```
+Just adding is not enough for you to push to remote repository. GitHub require you to commit to your changes. When you commit, you also leave a message such that you can see your message on remote github repository. Use the following command:
+
+```
+git commit -m "YOUR COMMIT MESSAGE"
+```
+Once you committed your changes, it's finally time to push those changes in remote repository. Use the following command:
+```
+git push
+```
+Make sure to check the pushed changes in your remote repository for verification.
+
+### Git pull
 
 ### Git merge, rebase
 
