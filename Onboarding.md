@@ -30,6 +30,6 @@ To request GitHub, please send an email to rupal.saxena@unige.ch or indrit.begue
 ## H4 Building access
 Please email Virginie Sterpenich: virginie.sterpenich@fcbg.ch  to get access of H4 building. 
 
-## FCBG HUG Begue server
+## Fcbg HUG Begue server
 Please email the help desk of campus biotech: mailto:helpdesk@fcbg.ch 
 
