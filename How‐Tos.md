@@ -108,6 +108,7 @@ git pull
 * Don’t leave long-lived feature branches unmerged without updates.
 * Don’t ignore open Issues/PRs — keep the backlog tidy.
 
+💡 _This space belongs to all lab members — keep it clean, collaborative, and welcoming!_
 # TMS 
 
 # Lab Server
