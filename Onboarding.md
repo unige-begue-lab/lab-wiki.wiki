@@ -19,8 +19,11 @@ We use Basecamp for everything in our lab! To make announcements, for conversati
 To get a badge of Campus Biotech, please send a passport size photograph by email to [Mrs. Sarita Goutorbe](https://www.unige.ch/medecine/psyat/en/research-groups/christoph-nissen/membres-du-groupe/sarita-goutorbe). You will receive the email when your badge is ready. You can collect it from Campus Biotech Reception! They ask you to watch safety training videos and take a quick test! When you pass it, you will get your campus biotech badge. 
 
 ## Database access
+We use nasac database to store our data. Please request access using [Digital Workspace](https://unige-dwp.onbmc.com/dwp/app/#/page/5wyysful) of Unige.
 
 ## High Performance Computing (HPC) access
+We utilize HPC provided by Unige to run computationally heavy algorithms. Please request access of HPC using [Digital Workspace](https://unige-dwp.onbmc.com/dwp/app/#/page/5wyysful) of Unige.
+
 
 ## GitHub
 To request GitHub, please send an email to rupal.saxena@unige.ch or indrit.begue@unige.ch. For more details on GitHub, please refer to lab How-Tos [GitHub](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#github).
@@ -28,6 +31,6 @@ To request GitHub, please send an email to rupal.saxena@unige.ch or indrit.begue
 ## H4 Building access
 Please email (Virginie Sterpenich)[mailto:virginie.sterpenich@fcbg.ch] to get access of H4 building. 
 
-## FCBG HUG Begue server: 
+## FCBG HUG Begue server
 Please email the help desk of campus biotech[helpdesk@fcbg.ch](mailto:helpdesk@fcbg.ch).
 
