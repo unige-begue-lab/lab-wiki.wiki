@@ -26,8 +26,8 @@ To get a badge of Campus Biotech, please send a passport size photograph by emai
 To request GitHub, please send an email to rupal.saxena@unige.ch or indrit.begue@unige.ch. For more details on GitHub, please refer to lab How-Tos [GitHub](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#github).
 
 ## H4 Building access
+Please email (Virginie Sterpenich)[mailto:virginie.sterpenich@fcbg.ch] to get access of H4 building. 
 
-## H8 Building access
-
-## Patient Interview Room Server access
+## FCBG HUG Begue server: 
+Please email the help desk of campus biotech[helpdesk@fcbg.ch](mailto:helpdesk@fcbg.ch).
 
