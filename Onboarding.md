@@ -24,13 +24,12 @@ We use nasac database to store our data. Please request access using [Digital Wo
 ## High Performance Computing (HPC) access
 We utilize HPC provided by Unige to run computationally heavy algorithms. Please request access of HPC using [Digital Workspace](https://unige-dwp.onbmc.com/dwp/app/#/page/5wyysful) of Unige.
 
-
 ## GitHub
 To request GitHub, please send an email to rupal.saxena@unige.ch or indrit.begue@unige.ch. For more details on GitHub, please refer to lab How-Tos [GitHub](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#github).
 
 ## H4 Building access
-Please email (Virginie Sterpenich)[mailto:virginie.sterpenich@fcbg.ch] to get access of H4 building. 
+Please email Virginie Sterpenich: virginie.sterpenich@fcbg.ch  to get access of H4 building. 
 
 ## FCBG HUG Begue server
-Please email the help desk of campus biotech[helpdesk@fcbg.ch](mailto:helpdesk@fcbg.ch).
+Please email the help desk of campus biotech: mailto:helpdesk@fcbg.ch 
 
