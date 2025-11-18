@@ -34,13 +34,12 @@ You can also use a branch to publish a GitHub Pages site. For more information, 
 
 You must have write access to a repository to create a branch, open a pull request, or delete and restore branches in a pull request. For more information, see [Access permissions on GitHub](https://docs.github.com/en/get-started/learning-about-github/access-permissions-on-github).
 
-To create a new branch from your terminal:
-
+**To create a new branch from your terminal:**
 ```
 git checkout -b feature/NEW_FEATURE_NAME_YOU_ARE_WORKING_ON 
 ```
 
-To switch between two branches from your terminal:
+**To switch between two branches from your terminal:**
 First check which branches are available in your local machine:
 ```
 git branch  
@@ -53,13 +52,10 @@ Use following command to verify if you have successfully changed the branch name
 ```
 git status
 ```
-If this command mentions the name of the branch you wanna checkout, bravo, you have successfully changed a git branch in your local machine.
-
-
-
-
+If this command mentions the name of the branch you wanna checkout, bravo, you have successfully changed a git branch in your local machine. If you are facing any issue, please pay close attention to git status! Maybe you have some uncommitted changes which is stopping you from changing the branch.
 
 ### Git status
+_git status_ is the most important command in entire GitHub. This command should be your friend. This command help you track down what's going on in your local GitHub repository. When you run this command, and you are not sure what's happening, just copy the output of this command to google and try to understand what is happening!
 
 ### Git pull, add, commit, push
 
