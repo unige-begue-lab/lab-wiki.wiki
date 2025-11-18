@@ -108,7 +108,11 @@ git pull
 * Don’t leave long-lived feature branches unmerged without updates.
 * Don’t ignore open Issues/PRs — keep the backlog tidy.
 
-💡 _This space belongs to all lab members — keep it clean, collaborative, and welcoming!_
+**Author's note**
+💡 _If you plan to use ssh instead of http, please be extra careful! DO NOT share your private ssh key to GitHub!_
+💡 _This space belongs to all lab members — please keep it clean, collaborative, and welcoming!_
+💡 _At first, GitHub might feel a lot! But trust me, once you learn your way through it, their is no turning back! I promise :)_
+
 # TMS 
 
 # Lab Server
