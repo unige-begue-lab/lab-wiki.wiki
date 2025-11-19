@@ -21,4 +21,4 @@
 * [GitHub](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#github)
 * [TMS](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#tms)
 * [Lab Server](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#lab-server)
-* []()
+* [High Performance Computing](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#high-performance-computing)
