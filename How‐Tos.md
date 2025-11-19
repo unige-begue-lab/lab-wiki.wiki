@@ -20,7 +20,7 @@ To create a new repository, click on _New repository_ [here](https://github.com/
 Then click on _Create repository_. 
 
 ### Become collaborator in already existing repository
-If you are part of unige-begue-lab organization on GitHub, you should already see all the repositories of all lab members. Incase, you don't please contact rupal.saxena@unige.ch or indrit.begue@unige.ch.
+If you are part of unige-begue-lab organization on GitHub, you should already see all the repositories of all lab members. If you don't, please send an email on rupal.saxena@unige.ch or indrit.begue@unige.ch.
 
 ### Clone a repository
 When you create a repository on GitHub or wanna use the pre-existing repository, it exists as a remote repository. You can clone your repository to create a local copy on your computer and sync between the two locations.
