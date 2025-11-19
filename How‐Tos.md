@@ -30,7 +30,7 @@ When you create a repository on GitHub or wanna use the pre-existing repository,
 <img width="735" height="406" alt="Screenshot 2025-11-18 at 11 34 53" src="https://github.com/user-attachments/assets/68158150-ecdf-46a9-9de6-42847729acc9" />
 
 ### Git status
-_git status_ is the most important command in entire GitHub. This command should be your friend. This command help you track down what's going on in your local GitHub repository. When you run this command, and you are not sure what's happening, just copy the output of this command to google and try to understand what is happening!
+_git status_ is the most important command in entire GitHub. This command is friend. It helps you track down what's going on in your local GitHub repository. It outputs the current state of your local GitHub repository. 
 
 ### Branches of Github
 Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository.
