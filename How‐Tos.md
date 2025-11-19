@@ -5,9 +5,9 @@ If you are new to our lab or to any of the tools referenced in this document, th
 # GitHub
 
 ## GitHub access
-Please ensure that you have a GitHub account registered with your UNIGE email address (alternatively, you may add your UNIGE email address to an existing GitHub account). Once your GitHub account is properly configured, share your GitHub username and request access to the lab’s GitHub organization by contacting rupal.saxena@unige.ch or indrit.begue@unige.ch. Once you have the access, you should see all the lab repositories on [link](https://github.com/unige-begue-lab).
+Please ensure that you have a GitHub account registered with your UNIGE email address (alternatively, you may add your UNIGE email address to an existing GitHub account). Once your GitHub account is properly configured, share your GitHub username and request access to the lab’s GitHub organization by contacting rupal.saxena@unige.ch or indrit.begue@unige.ch. Once you have the access, you should see all the lab repositories on [link](https://github.com/orgs/unige-begue-lab/repositories).
 
-## Why we use GitHub
+## Why we use GitHub?
 Our lab use GitHub as it provides a centralized, version-controlled platform for managing code and collaborative projects. It enables seamless teamwork, transparency, and reproducibility across research activities. GitHub also ensures secure backup, easier sharing, and long-term maintenance of codebases and documentation.
 
 ## New to GitHub?
