@@ -10,7 +10,7 @@ Indrit created a Lab Manual for newly join lab members to start with. Please ref
 You will receive details of your username, email id, and temporary password of outlook on the email id you already provided. If not received it, please contact IT support.
 
 ## Laptop
-On the first day of work, you will be assigned a laptop. If it's already used in past, then directly enter your unige username and password to log in. If it's new, most likely you need to contact IT support.
+On the first day of work, you will be assigned a laptop. If it's already used in past, then directly enter your unige username and password to log in. If it's new, you need to contact IT support.
 
 ## Basecamp
 We use Basecamp for everything in our lab! To make announcements, for conversations, to post lab reports, etc. Indrit will invite you to join lab's basecamp.
