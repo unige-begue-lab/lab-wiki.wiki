@@ -113,9 +113,11 @@ git pull
 * Don’t ignore open Issues/PRs — keep the backlog tidy.
 
 ### Author's note
-- 💡 _If you plan to use ssh instead of https for cloning the repository, please be extra careful! DO NOT share your private ssh key to GitHub!_
-- 💡 _This space belongs to all lab members — please keep it clean, collaborative, and welcoming!_
-- 💡 _At first, GitHub might feel a lot! But trust me, once you learn it, there is no turning back! I promise :)_
+- 💡 _If you prefer using SSH instead of HTTPS when cloning a repository, just be extra careful — please don’t ever upload your private SSH key to GitHub!_
+- 💡 _Our GitHub space is shared by everyone in the lab, so let’s keep it tidy, collaborative, and welcoming for all._
+- 💡 _Please make sure others in the lab can easily reproduce your work. If you use a specific environment or Docker setup, it really helps to include those files in the repository._
+- 💡 _Try to keep a clear README in every project you work on! Future you will be very grateful!_
+- 💡 _GitHub can feel overwhelming at first, but once you get comfortable with it, it really becomes an amazing tool. You’ve got this :)_
 
 # TMS 
 
