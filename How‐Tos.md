@@ -156,7 +156,7 @@ After installing Label Studio (as shown above), follow these steps to create a n
 
 3. Navigate to Labeling Setup and click Custom Template 
 
-<img width="625" height="406" alt="image" src="https://github.com/user-attachments/assets/dd67b5a3-c4f2-4e08-881a-bbc4333b95f9" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/dd67b5a3-c4f2-4e08-881a-bbc4333b95f9" />
 
 <img width="639" height="416" alt="image" src="https://github.com/user-attachments/assets/d9430772-56b5-47e9-826a-2bae194fe79f" />
 
