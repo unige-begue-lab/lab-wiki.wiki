@@ -119,10 +119,6 @@ git pull
 - 💡 _Try to keep a clear README in every project you work on! Future you will be very grateful!_
 - 💡 _GitHub can feel overwhelming at first, but once you get comfortable with it, it really becomes an amazing tool. You’ve got this :)_
 
-# TMS 
-
-# Lab Server
-
 # Data Labeling Tool
 Data labeling is the process of identifying raw data—such as images, text files, videos, or audio—and adding informative, meaningful tags or annotations to provide context, allowing a machine learning (ML) model to learn from it. In essence, it is the method of "teaching" an AI system by telling it what the input data represents, which allows the model to map inputs to desired outputs in supervised learning.
 This process is a critical preprocessing step in machine learning, often called "ground truth," as it acts as the benchmark for accuracy in AI systems. Labelled data is also useful incase of evaluating a model performance. In our lab, we utilize Label Studio tool to label data.
