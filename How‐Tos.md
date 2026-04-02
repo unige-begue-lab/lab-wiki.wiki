@@ -125,20 +125,13 @@ git pull
 
 # Data Labeling Tool
 Data labeling is the process of identifying raw data—such as images, text files, videos, or audio—and adding informative, meaningful tags or annotations to provide context, allowing a machine learning (ML) model to learn from it. In essence, it is the method of "teaching" an AI system by telling it what the input data represents, which allows the model to map inputs to desired outputs in supervised learning.
-This process is a critical preprocessing step in machine learning, often called "ground truth," as it acts as the benchmark for accuracy in AI systems. Labelled data is also useful incase of evaluating a model performance. 
-
-In our lab, we utilize label studio as a tool to label data. Using Label Studio, once can label:
-- Audio Data
-- Video Data
-- Images
-- Time Series
-- etc.
+This process is a critical preprocessing step in machine learning, often called "ground truth," as it acts as the benchmark for accuracy in AI systems. Labelled data is also useful incase of evaluating a model performance. In our lab, we utilize Label Studio tool to label data.
 
 Shown Below are some options Label Studio provides for different types of data:
 
 <img width="622" height="322" alt="image" src="https://github.com/user-attachments/assets/2e4e07b0-b24e-44ea-8330-b2ba55f5e748" />
 
-Label Studio is an Open Source Data Labelling tool. You can install it locally, therefore removing the need of utilizing online tools which require sharing important data to online websites. It offers advanced features to handle different types of data! It also provides option to create custom labeling features. It a well documentation tool, easy to use, and free of cost.
+Label Studio is an open-source data labeling tool that can be installed locally, so you do not need to rely on online platforms that require uploading sensitive data to external websites. It supports a wide range of data types, includes advanced labeling features, and allows the creation of custom labeling interfaces. It is well documented, user-friendly, and free to use.
 
 ## How to Setup Label Studio in you computer?
 
@@ -150,25 +143,24 @@ Full documentation of Label Studio: [click here](https://labelstud.io/guide/quic
 
 ## How to create a new project and add custom features in Label Studio?
 
-Once installation of Label Studio is completed (as shown above), please follow the steps below to create a new project and add custom features:
-
+After installing Label Studio (as shown above), follow these steps to create a new project and add custom features.
 
 1. Create New Project
 
 <img width="701" height="450" alt="image" src="https://github.com/user-attachments/assets/c341ca8c-eb50-4ac3-b5e2-87537c269392" />
 
 
-2. Write Project Name and Description
+2. Enter the project name and description.
 
 <img width="638" height="414" alt="image" src="https://github.com/user-attachments/assets/81e84a1e-acdc-4ab0-9f0d-12048c3c1ef2" />
 
-3. Navigate to Labeling Setup and click on Custom Template 
+3. Navigate to Labeling Setup and click Custom Template 
 
 <img width="625" height="406" alt="image" src="https://github.com/user-attachments/assets/dd67b5a3-c4f2-4e08-881a-bbc4333b95f9" />
 
 <img width="639" height="416" alt="image" src="https://github.com/user-attachments/assets/d9430772-56b5-47e9-826a-2bae194fe79f" />
 
-4. Update Custom Template (Eg shown below has custom template build for eye blink labels)
+4. Update the custom template (an example for eye blink labeling is shown below)
 
 <img width="633" height="412" alt="image" src="https://github.com/user-attachments/assets/63e12aef-f203-446f-b4be-1973b9ba8285" />
 
