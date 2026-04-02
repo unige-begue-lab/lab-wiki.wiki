@@ -129,7 +129,7 @@ This process is a critical preprocessing step in machine learning, often called 
 
 Shown Below are some options Label Studio provides for different types of data:
 
-<img width="622" height="322" alt="image" src="https://github.com/user-attachments/assets/2e4e07b0-b24e-44ea-8330-b2ba55f5e748" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/2e4e07b0-b24e-44ea-8330-b2ba55f5e748" />
 
 Label Studio is an open-source data labeling tool that can be installed locally, so you do not need to rely on online platforms that require uploading sensitive data to external websites. It supports a wide range of data types, includes advanced labeling features, and allows the creation of custom labeling interfaces. It is well documented, user-friendly, and free to use.
 
@@ -137,7 +137,7 @@ Label Studio is an open-source data labeling tool that can be installed locally,
 
 Please follow the steps shown below:
 
-<img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/05080954-9368-4c8d-a4ba-0a8f717981ca" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/05080954-9368-4c8d-a4ba-0a8f717981ca" />
 
 Full documentation of Label Studio: [click here](https://labelstud.io/guide/quick_start)
 
@@ -147,38 +147,38 @@ After installing Label Studio (as shown above), follow these steps to create a n
 
 1. Create New Project
 
-<img width="701" height="450" alt="image" src="https://github.com/user-attachments/assets/c341ca8c-eb50-4ac3-b5e2-87537c269392" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/c341ca8c-eb50-4ac3-b5e2-87537c269392" />
 
 
 2. Enter the project name and description.
 
-<img width="638" height="414" alt="image" src="https://github.com/user-attachments/assets/81e84a1e-acdc-4ab0-9f0d-12048c3c1ef2" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/81e84a1e-acdc-4ab0-9f0d-12048c3c1ef2" />
 
 3. Navigate to Labeling Setup and click Custom Template 
 
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/dd67b5a3-c4f2-4e08-881a-bbc4333b95f9" />
 
-<img width="639" height="416" alt="image" src="https://github.com/user-attachments/assets/d9430772-56b5-47e9-826a-2bae194fe79f" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/d9430772-56b5-47e9-826a-2bae194fe79f" />
 
 4. Update the custom template (an example for eye blink labeling is shown below)
 
-<img width="633" height="412" alt="image" src="https://github.com/user-attachments/assets/63e12aef-f203-446f-b4be-1973b9ba8285" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/63e12aef-f203-446f-b4be-1973b9ba8285" />
 
 5. Project is now ready to upload data
 
-<img width="612" height="397" alt="image" src="https://github.com/user-attachments/assets/a1e11778-23b8-4283-bece-2dc0f39c2127" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/a1e11778-23b8-4283-bece-2dc0f39c2127" />
 
 6. UI once data is uploaded to label
 
-<img width="613" height="398" alt="image" src="https://github.com/user-attachments/assets/53b4dd49-c97c-44c4-90cd-9edf0ae37d7d" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/53b4dd49-c97c-44c4-90cd-9edf0ae37d7d" />
 
 7. Label the data using the tool
 
-<img width="621" height="403" alt="image" src="https://github.com/user-attachments/assets/f5981bd5-4cd4-4a9c-abb4-238311aa37de" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/f5981bd5-4cd4-4a9c-abb4-238311aa37de" />
 
 8. Export the labels 
 
-<img width="674" height="437" alt="image" src="https://github.com/user-attachments/assets/182d2828-a14a-43b6-85d8-34e17d3c8bb6" />
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/182d2828-a14a-43b6-85d8-34e17d3c8bb6" />
 
 
 
