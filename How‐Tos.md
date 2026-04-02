@@ -124,6 +124,28 @@ git pull
 # Lab Server
 
 # Label Data
-<img width="622" height="322" alt="image" src="https://github.com/user-attachments/assets/fdc1776f-11ec-469b-b290-e5534c978a0d" />
+Data labeling is the process of identifying raw data—such as images, text files, videos, or audio—and adding informative, meaningful tags or annotations to provide context, allowing a machine learning (ML) model to learn from it. In essence, it is the method of "teaching" an AI system by telling it what the input data represents, which allows the model to map inputs to desired outputs in supervised learning.
+This process is a critical preprocessing step in machine learning, often called "ground truth," as it acts as the benchmark for accuracy in AI systems. Labelled data is also useful incase of evaluating a model performance. 
+
+In our lab, we utilize label studio as a tool to label data. Using Label Studio, once can label:
+- Audio Data
+- Video Data
+- Images
+- Time Series
+- etc.
+
+Shown Below are some options Label Studio provides for different types of data:
+<img width="622" height="322" alt="image" src="https://github.com/user-attachments/assets/2e4e07b0-b24e-44ea-8330-b2ba55f5e748" />
+
+Label Studio is an Open Source Data Labelling tool. You can install it locally, therefore removing the need of utilizing online tools which require sharing important data to online websites. It offers advanced features to handle different types of data! It also provides option to create custom labeling features. It a well documentation tool, easy to use, and free of cost.
+
+## How to Setup Label Studio in you computer?
+
+Please follow the steps shown below:
+<img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/05080954-9368-4c8d-a4ba-0a8f717981ca" />
+
+Full documentation of Label Studio: [click here](https://labelstud.io/guide/quick_start)
+
+## How to create a new project and add custom features in Label Studio?
 
 
