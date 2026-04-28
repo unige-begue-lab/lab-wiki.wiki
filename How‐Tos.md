@@ -182,7 +182,8 @@ Once you have username, IP, and password, you can connect to Lab Server in 2 way
 
 - Directly from Desktop: Use your password to connect to Lab Server directly from Desktop in Lab.
 
-- SSH for your daily usecases: For your daily usecases, connect using SSH:
+- SSH for your daily usecases: 
+For your daily usecases, connect using SSH:
 ```
 ssh username@IP_OR_SERVER_NAME
 ```
