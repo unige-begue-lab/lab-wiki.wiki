@@ -1,7 +1,5 @@
 If you are new to our lab or to any of the tools referenced in this document, this page is intended for you. It provides a concise introduction to each section and serves as a starting point for learning many of the tools commonly used within the lab.
 
-# High Performance Computing 
-
 # GitHub
 
 ## GitHub access
