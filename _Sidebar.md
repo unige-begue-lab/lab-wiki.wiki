@@ -17,3 +17,4 @@
 
 * [GitHub](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#github)
 * [Data Labeling Tool](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#data-labeling-tool)
+* [Lab Server](https://github.com/unige-begue-lab/lab-wiki/wiki/How%E2%80%90Tos#lab-server)
