@@ -320,8 +320,10 @@ This directory is intended for:
 - Collaborative datasets
 - Shared experiment outputs
 - Common resources used by multiple users
+
 Make sure to:
 - Organize your files properly (use folders per project/user)
 - Avoid deleting or modifying others’ data without permission
 - Use clear naming conventions for easy collaboration
+
 This helps maintain a clean and efficient shared workspace for everyone.
