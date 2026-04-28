@@ -175,6 +175,146 @@ After installing Label Studio (as shown above), follow these steps to create a n
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/182d2828-a14a-43b6-85d8-34e17d3c8bb6" />
 
 # Lab Server
+A dedicated lab server like begue-ai-server is designed to handle computationally intensive tasks, such as training, testing, and running (inference) AI models. It is also useful for running large-scale data processing and heavy analytical workloads that would be slow or impractical on personal machines. To get IP, username, and password of Lab Server, contact Rupal Saxena or Indrit Bègue.
+
+## Connect to Lab Server
+Once you have username, IP, and password, you can connect to Lab Server in 2 ways:
+
+- Directly from Desktop: Use your password to connect to Lab Server directly from Desktop in Lab.
+
+- SSH for your daily usecases: For your daily usecases, connect using SSH:
+```
+ssh username@IP_OR_SERVER_NAME
+```
+
+When logging in from a new device for the first time, you will need the IP of the server. After your first login, you can avoid using the IP every time by setting up an SSH alias:
+
+Edit your SSH config file:
+```
+vim ~/.ssh/config
+```
+
+Add the following:
+```
+Host begue-ai-server
+    HostName IP_ADDRESS
+    User username
+```
+exit vim.
+
+Now you can simply connect to server using:
+```
+ssh begue-ai-server
+```
+
+## Install Conda in Server
+
+Download and install Miniconda:
+```
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
+```
+Follow the installation steps and allow initialization when prompted. Then reload your shell:
+```
+source ~/.bashrc
+```
+Verify installation:
+```
+conda --version
+```
+Create and activate a new environment:
+```
+conda create -n name_of_ur_new_conda_env python=3.11
+conda activate name_of_ur_new_conda_env
+```
+
+## How can I work with pre-existing code from GitHub in Server?
+Git is already installed on the server, so you do not need to install it yourself.
+Use the following command to clone a repository from GitHub:
+git clone https://github.com/username/repository.git
+Make your changes locally in the server and push them back to GitHub when ready:
+git add .git commit -m "your message"git push
+
+How to write codes directly in Server?
+One of the most efficient ways to work is to write and edit code directly on the server instead of copying files from your local machine.
+For example, if you are using Visual Studio Code:
+
+
+Install the Remote - SSH extension
+
+
+Connect to the server directly from VS Code
+
+
+This allows you to:
+
+
+Write new code
+
+
+Edit existing files
+
+
+Manage directories
+
+
+—all directly on the server with a full development interface.
+
+Mount NASAC
+Mount NASAC database to the server when working with databases in NASAC:
+gio mount smb://nasac-m2.isis.unige.ch/m-BegueLab
+This command will ask for credentials as shown below, please enter your UNIGE credentials for authentication:
+Authentication RequiredEnter user and password for share “m-beguelab” on “nasac-m2.isis.unige.ch”:User [saxena]: ENTER_UNIGE_USERNAMEDomain [WORKGROUP]: ISIsPassword: ENTER_UNIGE_PASSWORD
+Verify if it's successfully mounted using the following command:
+gio mount -l
+The mounted data will be available at the following path:
+/run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab
+Navigate to the data path using:
+cd /run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab
+
+How can I monitor CPU and GPU usage in server?
+Monitoring running processes is very useful, especially in a shared environment.
+To monitor CPU usage and active processes:
+htop
+To monitor GPU usage:
+nvidia-smi -l 1
+These tools help you:
+
+
+Track your jobs
+
+
+Check server load
+
+
+See what other users are running
+
+
+
+I am running a code but I don't wanna stay connected to server the whole time, what should I do??
+When running long processes or transferring data, you don’t need to stay connected to the server continuously.
+Use tmux, a terminal multiplexer that allows you to run sessions in the background:
+tmux
+Run your code inside tmux, then detach:
+Ctrl + B, then D
+You can safely disconnect from the server, and your process will keep running.
+To return later:
+tmux attach
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Lab Server
 A dedicated lab server like begue-ai-server is designed to handle computationally intensive tasks, such as training, testing, and running (inference) AI models. It is also useful to run computationally heavy analysis. To get IP, username, and password of Lab Server, contact Rupal Saxena or Indrit Bègue. 
 
 ## Connect to Lab Server
@@ -188,9 +328,11 @@ When logging from a new device for the first time, you will need IP of server. A
 
 ## Install Conda in Server
 
-## Clone GitHub Repository
+## How can I work with pre-existing code from GitHub in Server?
+Git is already installed in server. You don't need to install it yourself. Use git clone command to clone GitHub repository you wanna work on. Push to GitHub any changes you made in the code. 
 
-## Connect Server from Visual Studio Code
+## How to write codes directly in Server?
+One of the most useful thing to do it to write codes directly on Server instead of copying everything from local machine. For example if you are using Visual Studio Code, you can download remote ssh in Visual Studio Code and connect the server directly from VS Code. Then you can easily write new code, update previous code, delete files, etc directly from Visual Studio Code. 
 
 ## Mount NASAC
 Mount NASAC database to the server when working with databases in NASAC:
@@ -216,15 +358,11 @@ Navigate to the data path using the command:
 cd /run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab
 ```
 
-## Monitoring
+## How can I monitor CPU and GPU usage in server?
+When running codes, monitory runs could be very useful. Monitoring is also very useful when you wanna know who else is running code in server. This can be used for user management. Use the command: ```htop``` on server from terminal to monitor commands which are running. It will also describe you CPU usage of the server. To monitor GPU usage, you can use the command ```nvidia-smi -l 1```.
 
-### nvcc --version
-
-### htop
-
-### nvidia-smi -l 1
-
-## tmux 
+## I am running a code but I don't wanna stay connected to server the whole time, what should I do??
+When you are running a code or copying a data from server and you don't wanna stay connected to server anymore, you can use tmux.  
 
 ## Shared Data space for collaborative data
 
