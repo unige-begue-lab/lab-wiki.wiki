@@ -192,7 +192,29 @@ When logging from a new device for the first time, you will need IP of server. A
 
 ## Connect Server from Visual Studio Code
 
-## Connect Data
+## Mount NASAC
+Mount NASAC database to the server when working with databases in NASAC:
+```
+gio mount smb://nasac-m2.isis.unige.ch/m-BegueLab
+```
+This command will ask for credentials as shown below, please enter your unige credentials for authentication:
+```
+Authentication Required
+Enter user and password for share “m-beguelab” on “nasac-m2.isis.unige.ch”:
+User [saxena]: ENTER_UNIGE_USERNAME
+Domain [WORKGROUP]: ISIs
+Password: ENTER_UNIGE_PASSWORD
+```
+Verify if it's succesfully mounted using the following command:
+```
+gio mount -l
+```
+The mounted data will be available at the following path: "/run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab"
+
+Navigate to the data path using the command:
+```
+cd /run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab
+```
 
 ## Monitoring
 
