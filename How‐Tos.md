@@ -229,51 +229,56 @@ conda activate name_of_ur_new_conda_env
 ```
 
 ## How can I work with pre-existing code from GitHub in Server?
-Git is already installed on the server, so you do not need to install it yourself.
-Use the following command to clone a repository from GitHub:
+
+Git is already installed on the server, so you do not need to install it yourself. Use the following command to clone a repository from GitHub:
+```
 git clone https://github.com/username/repository.git
+```
+
 Make your changes locally in the server and push them back to GitHub when ready:
-git add .git commit -m "your message"git push
+```
+git add .
+git commit -m "your message"
+git push
+```
 
-How to write codes directly in Server?
+## How to write codes directly in Server?
 One of the most efficient ways to work is to write and edit code directly on the server instead of copying files from your local machine.
-For example, if you are using Visual Studio Code:
-
-
-Install the Remote - SSH extension
-
-
-Connect to the server directly from VS Code
-
+For example, if you are using Visual Studio Code: 
+- Install the Remote - SSH extension
+- Connect to the server directly from VS Code.
 
 This allows you to:
+- Write new code
+- Edit existing files
+- Manage directories
+all directly on the server with a full development interface.
 
-
-Write new code
-
-
-Edit existing files
-
-
-Manage directories
-
-
-—all directly on the server with a full development interface.
-
-Mount NASAC
+## Mount NASAC
 Mount NASAC database to the server when working with databases in NASAC:
+```
 gio mount smb://nasac-m2.isis.unige.ch/m-BegueLab
+```
 This command will ask for credentials as shown below, please enter your UNIGE credentials for authentication:
-Authentication RequiredEnter user and password for share “m-beguelab” on “nasac-m2.isis.unige.ch”:User [saxena]: ENTER_UNIGE_USERNAMEDomain [WORKGROUP]: ISIsPassword: ENTER_UNIGE_PASSWORD
+```
+Authentication Required
+Enter user and password for share “m-beguelab” on “nasac-m2.isis.unige.ch”:
+User [saxena]: ENTER_UNIGE_USERNAME
+Domain [WORKGROUP]: ISIs
+Password: ENTER_UNIGE_PASSWORD
+```
 Verify if it's successfully mounted using the following command:
+```
 gio mount -l
-The mounted data will be available at the following path:
-/run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab
-Navigate to the data path using:
+```
+The mounted data will be available at the following path: "/run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab". Navigate to the data path using:
+```
 cd /run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab
+```
 
-How can I monitor CPU and GPU usage in server?
+## How can I monitor CPU and GPU usage in server?
 Monitoring running processes is very useful, especially in a shared environment.
+
 To monitor CPU usage and active processes:
 htop
 To monitor GPU usage:
