@@ -174,5 +174,39 @@ After installing Label Studio (as shown above), follow these steps to create a n
 
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/182d2828-a14a-43b6-85d8-34e17d3c8bb6" />
 
+# Lab Server
+A dedicated lab server like begue-ai-server is designed to handle computationally intensive tasks, such as training, testing, and running (inference) AI models. It is also useful to run computationally heavy analysis. To get IP, username, and password of Lab Server, contact Rupal Saxena or Indrit Bègue. 
+
+## Connect to Lab Server
+Once you have username, IP, and password, you can connect to Lab Server in 2 ways:
+1. Directly from Desktop: Use your password to connect to Lab Server directly from Desktop in Lab.
+2. Ssh for your daily usecases: For your daily usecases ssh to begue-ai-server. 
+```
+ssh username@IP_OR_SERVER_NAME
+```
+When logging from a new device for the first time, you will need IP of server. After your first login, you can avoid using IP everytime by setting up 
+
+## Install Conda in Server
+
+## Clone GitHub Repository
+
+## Connect Server from Visual Studio Code
+
+## Connect Data
+
+## Monitoring
+
+### nvcc --version
+
+### htop
+
+### nvidia-smi -l 1
+
+## tmux 
+
+## Shared Data space for collaborative data
+
+## MATLAB
+
 
 
