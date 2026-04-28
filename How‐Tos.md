@@ -271,7 +271,9 @@ Verify if it's successfully mounted using the following command:
 ```
 gio mount -l
 ```
-The mounted data will be available at the following path: "/run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab". Navigate to the data path using:
+The mounted data will be available at the following path: "/run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab".
+
+Navigate to the data path using:
 ```
 cd /run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab
 ```
@@ -280,98 +282,46 @@ cd /run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-begue
 Monitoring running processes is very useful, especially in a shared environment.
 
 To monitor CPU usage and active processes:
+```
 htop
+```
+
 To monitor GPU usage:
+```
 nvidia-smi -l 1
+```
+
 These tools help you:
-
-
-Track your jobs
-
-
-Check server load
-
-
-See what other users are running
-
-
-
-I am running a code but I don't wanna stay connected to server the whole time, what should I do??
-When running long processes or transferring data, you don’t need to stay connected to the server continuously.
-Use tmux, a terminal multiplexer that allows you to run sessions in the background:
-tmux
-Run your code inside tmux, then detach:
-Ctrl + B, then D
-You can safely disconnect from the server, and your process will keep running.
-To return later:
-tmux attach
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Lab Server
-A dedicated lab server like begue-ai-server is designed to handle computationally intensive tasks, such as training, testing, and running (inference) AI models. It is also useful to run computationally heavy analysis. To get IP, username, and password of Lab Server, contact Rupal Saxena or Indrit Bègue. 
-
-## Connect to Lab Server
-Once you have username, IP, and password, you can connect to Lab Server in 2 ways:
-1. Directly from Desktop: Use your password to connect to Lab Server directly from Desktop in Lab.
-2. Ssh for your daily usecases: For your daily usecases ssh to begue-ai-server. 
-```
-ssh username@IP_OR_SERVER_NAME
-```
-When logging from a new device for the first time, you will need IP of server. After your first login, you can avoid using IP everytime by setting up 
-
-## Install Conda in Server
-
-## How can I work with pre-existing code from GitHub in Server?
-Git is already installed in server. You don't need to install it yourself. Use git clone command to clone GitHub repository you wanna work on. Push to GitHub any changes you made in the code. 
-
-## How to write codes directly in Server?
-One of the most useful thing to do it to write codes directly on Server instead of copying everything from local machine. For example if you are using Visual Studio Code, you can download remote ssh in Visual Studio Code and connect the server directly from VS Code. Then you can easily write new code, update previous code, delete files, etc directly from Visual Studio Code. 
-
-## Mount NASAC
-Mount NASAC database to the server when working with databases in NASAC:
-```
-gio mount smb://nasac-m2.isis.unige.ch/m-BegueLab
-```
-This command will ask for credentials as shown below, please enter your unige credentials for authentication:
-```
-Authentication Required
-Enter user and password for share “m-beguelab” on “nasac-m2.isis.unige.ch”:
-User [saxena]: ENTER_UNIGE_USERNAME
-Domain [WORKGROUP]: ISIs
-Password: ENTER_UNIGE_PASSWORD
-```
-Verify if it's succesfully mounted using the following command:
-```
-gio mount -l
-```
-The mounted data will be available at the following path: "/run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab"
-
-Navigate to the data path using the command:
-```
-cd /run/user/$(id -u)/gvfs/smb-share:server=nasac-m2.isis.unige.ch,share=m-beguelab
-```
-
-## How can I monitor CPU and GPU usage in server?
-When running codes, monitory runs could be very useful. Monitoring is also very useful when you wanna know who else is running code in server. This can be used for user management. Use the command: ```htop``` on server from terminal to monitor commands which are running. It will also describe you CPU usage of the server. To monitor GPU usage, you can use the command ```nvidia-smi -l 1```.
+- Track your jobs
+- Check server load
+- See what other users are running
 
 ## I am running a code but I don't wanna stay connected to server the whole time, what should I do??
-When you are running a code or copying a data from server and you don't wanna stay connected to server anymore, you can use tmux.  
+When running long processes or transferring data, you don’t need to stay connected to the server continuously.
+Use tmux, a terminal multiplexer that allows you to run sessions in the background:
+```
+tmux
+```
+Run your code inside tmux, then detach: Ctrl + B, then D
+
+You can safely disconnect from the server, and your process will keep running.
+
+To return later:
+```
+tmux a
+```
 
 ## Shared Data space for collaborative data
-
-## MATLAB
-
-
-
+Share your data with your colleagues using a common storage space on the server. Store all shared datasets and files in:
+```
+/mnt/shared
+```
+This directory is intended for:
+- Collaborative datasets
+- Shared experiment outputs
+- Common resources used by multiple users
+Make sure to:
+- Organize your files properly (use folders per project/user)
+- Avoid deleting or modifying others’ data without permission
+- Use clear naming conventions for easy collaboration
+This helps maintain a clean and efficient shared workspace for everyone.
