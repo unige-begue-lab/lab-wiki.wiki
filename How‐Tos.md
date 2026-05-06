@@ -3,7 +3,7 @@ If you are new to our lab or to any of the tools referenced in this document, th
 # GitHub
 
 ## GitHub access
-Please ensure that you have a GitHub account registered with your UNIGE email address (alternatively, you may add your UNIGE email address to an existing GitHub account). Once your GitHub account is properly configured, share your GitHub username and request access to the lab’s GitHub organization by contacting rupal.saxena@unige.ch or indrit.begue@unige.ch. Once you have the access, you should see all the lab repositories on [link](https://github.com/orgs/unige-begue-lab/repositories).
+Please ensure that you have a GitHub account registered with your UNIGE email address (alternatively, you may add your UNIGE email address to an existing GitHub account). Once your GitHub account is properly configured, share your GitHub username and request access to the lab’s GitHub organization by contacting Lorina Sinanaj or Indrit Bègue. Once you have the access, you should see all the lab repositories on [link](https://github.com/orgs/unige-begue-lab/repositories).
 
 ## Why we use GitHub?
 Our lab use GitHub as it provides a centralized, version-controlled platform for managing code and collaborative projects. It enables seamless teamwork, transparency, and reproducibility across research activities. GitHub also ensures secure backup, easier sharing, and long-term maintenance of codebases and documentation.
@@ -18,7 +18,7 @@ To create a new repository, click on _New repository_ [here](https://github.com/
 Then click on _Create repository_. 
 
 ### Become collaborator in already existing repository
-If you are part of unige-begue-lab organization on GitHub, you should already see all the repositories of all lab members. If you don't, please send an email on rupal.saxena@unige.ch or indrit.begue@unige.ch.
+If you are part of unige-begue-lab organization on GitHub, you should already see all the repositories of all lab members. If you don't, please send an email to Lorina Sinanaj or Indrit Bègue.
 
 ### Clone a repository
 When you create a repository on GitHub or wanna use the pre-existing repository, it exists as a remote repository. You can clone your repository to create a local copy on your computer and sync between the two locations.
@@ -175,7 +175,7 @@ After installing Label Studio (as shown above), follow these steps to create a n
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/182d2828-a14a-43b6-85d8-34e17d3c8bb6" />
 
 # Lab Server
-A dedicated lab server like begue-ai-server is designed to handle computationally intensive tasks, such as training, testing, and running (inference) AI models. It is also useful for running large-scale data processing and heavy analytical workloads that would be slow or impractical on personal machines. To get IP, username, and password of Lab Server, contact Rupal Saxena or Indrit Bègue.
+A dedicated lab server like begue-ai-server is designed to handle computationally intensive tasks, such as training, testing, and running (inference) AI models. It is also useful for running large-scale data processing and heavy analytical workloads that would be slow or impractical on personal machines. To get IP, username, and password of Lab Server, contact Lorina Sinanaj or Indrit Bègue.
 
 ## Connect to Lab Server
 Once you have username, IP, and password, you can connect to Lab Server in 2 ways:
