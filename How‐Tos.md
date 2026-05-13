@@ -307,10 +307,31 @@ Run your code inside tmux, then detach: Ctrl + B, then D
 
 You can safely disconnect from the server, and your process will keep running.
 
-To return later:
+To return later to the last tmux session:
 ```
 tmux a
 ```
+
+You can have multiple sessions on tmux. To list all the tmux sessions, use the following command:
+```
+tmux ls
+```
+
+In order to open a new session with a unique tag, open a tmux session with the command:
+
+```
+tmux new -s unique_session_name
+```
+
+In order to detach from the session: Ctrl + B, then D
+
+Then, if you wanna open the unique session again, please use the following command:
+
+```
+tmux a -t unique_session_name
+```
+
+If you wanna exit a tmux session, write ```exit``` and press enter.
 
 ## Shared Data space for collaborative data
 Share your data with your colleagues using a common storage space on the server. Store all shared datasets and files in:
